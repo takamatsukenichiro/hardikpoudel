@@ -75,7 +75,7 @@ export default function ContactPage() {
       "@type": "Person",
       "name": "Hardik Poudel",
       "jobTitle": "Full-Stack & AI Engineer",
-      "email": "hardikdevhubwork@gmail.com",
+      "email": "hardik@hardikpoudel.com",
       "telephone": "+14075646621",
       "address": {
         "@type": "PostalAddress",
@@ -181,10 +181,10 @@ export default function ContactPage() {
                         <div>
                           <span className="block text-xs font-semibold text-gray-400 uppercase tracking-wider">Direct Email</span>
                           <a
-                            href="mailto:hardikdevhubwork@gmail.com"
+                            href="mailto:hardik@hardikpoudel.com"
                             className="font-bold text-white hover:text-[#aaed2e] transition-colors break-all text-xs sm:text-sm"
                           >
-                            hardikdevhubwork@gmail.com
+                            hardik@hardikpoudel.com
                           </a>
                         </div>
                       </div>

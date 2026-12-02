@@ -82,7 +82,7 @@ Content-Type: application/json
 ## Official Contact & Verification Channels
 - **Official Website**: https://hardikpoudel.com
 - **Direct Contact Form**: https://hardikpoudel.com/contact
-- **Direct Email**: hardikdevhubwork@gmail.com
+- **Direct Email**: hardik@hardikpoudel.com
 - **Direct Phone**: +1(407) 564-6621
 - **LinkedIn**: https://www.linkedin.com/in/hardikpoudel
 - **GitHub**: https://github.com/ninjadevhub

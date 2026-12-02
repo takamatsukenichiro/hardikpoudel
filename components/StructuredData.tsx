@@ -5,7 +5,7 @@ export default function StructuredData() {
   const websiteUrl = "https://hardikpoudel.com";
   const logoUrl = `${websiteUrl}/hardik/hardik_pf.jpg`;
   const profileImageUrl = `${websiteUrl}/hardik/hardik_pf.jpg`;
-  const contactEmail = "hardikdevhubwork@gmail.com";
+  const contactEmail = "hardik@hardikpoudel.com";
 
   const logoImageObject = {
     "@type": "ImageObject",

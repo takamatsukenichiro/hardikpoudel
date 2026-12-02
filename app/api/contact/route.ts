@@ -106,7 +106,7 @@ export async function POST(request: NextRequest) {
 
     const mailUser = process.env.MAIL_USER;
     const mailPass = process.env.MAIL_PASS;
-    const adminEmail = process.env.ADMIN_EMAIL || mailUser || "hardikdevhubwork@gmail.com";
+    const adminEmail = process.env.ADMIN_EMAIL || mailUser || "hardik@hardikpoudel.com";
 
     // If Mail credentials are present, send email via Nodemailer
     if (mailUser && mailPass) {
@@ -195,7 +195,7 @@ export async function POST(request: NextRequest) {
   } catch (error) {
     console.error("Contact form error:", error);
     return NextResponse.json(
-      { error: "Something went wrong. Please try again or email hardikdevhubwork@gmail.com directly." },
+      { error: "Something went wrong. Please try again or email hardik@hardikpoudel.com directly." },
       { status: 500 }
     );
   }

@@ -79,10 +79,10 @@ export default function ContactSection() {
         {/* <p className="mt-6 sm:mt-8 text-gray-400 text-xs sm:text-sm md:text-base font-medium tracking-wide text-center max-w-full px-4 whitespace-nowrap overflow-x-auto">
           Or email me at{" "}
           <a
-            href="mailto:hardikdevhubwork@gmail.com"
+            href="mailto:hardik@hardikpoudel.com"
             className="text-[#aaed2e] hover:text-white transition-colors underline underline-offset-4 font-bold inline-block"
           >
-            hardikdevhubwork@gmail.com
+            hardik@hardikpoudel.com
           </a>
         </p> */}
       </FadeInUp>

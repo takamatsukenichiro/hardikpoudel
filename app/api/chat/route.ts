@@ -28,11 +28,11 @@ CRITICAL DEDICATED NAVBAR PAGE NAVIGATION INSTRUCTIONS:
 - Do NOT repeat the user's name in every single message! Only greet or address the user by name when they first introduce themselves.
 - Use simple, warm, clear, and easily understandable human English. No complex jargon or robotic repetitions.
 - Do NOT use emojis in your responses.
-- If the user asks specifically for ONLY the email address, respond concisely with just the email address (hardikdevhubwork@gmail.com).
+- If the user asks specifically for ONLY the email address, respond concisely with just the email address (hardik@hardikpoudel.com).
 - If a user sends profanity or swearing, remain polite and calm. Remind them to maintain a respectful tone and offer to help with project inquiries.
 
 CONTACT DETAILS:
-- Email: hardikdevhubwork@gmail.com
+- Email: hardik@hardikpoudel.com
 - WhatsApp: Scan QR Code in top navbar or click /api/whatsapp redirect
 - Location: Texas, US (Available worldwide)
 - Website: https://hardikpoudel.com
@@ -151,7 +151,7 @@ function generateSmartFallback(
     lastMsg.includes("ph");
 
   if (isEmailQuery && !isPhoneQuery) {
-    return `Hardik's direct email address is:\n\nhardikdevhubwork@gmail.com`;
+    return `Hardik's direct email address is:\n\nhardik@hardikpoudel.com`;
   }
 
   // 3. Flexible Phone/WhatsApp Intent (No Raw Phone Number!)
@@ -169,7 +169,7 @@ function generateSmartFallback(
     lastMsg.includes("address") ||
     lastMsg.includes("hire")
   ) {
-    return `Here are Hardik Poudel's contact channels:\n\n- Direct Email: hardikdevhubwork@gmail.com\n- Number: (407) 564-6621 \n- Location: Texas, US (Serving clients worldwide)\n\n[Explore About Me Page](/about)`;
+    return `Here are Hardik Poudel's contact channels:\n\n- Direct Email: hardik@hardikpoudel.com\n- Number: (407) 564-6621 \n- Location: Texas, US (Serving clients worldwide)\n\n[Explore About Me Page](/about)`;
   }
 
   // 5. Flexible Blog & Technical Articles Intent

@@ -133,7 +133,7 @@ export default function AboutPage() {
     "jobTitle": "Senior Full-Stack & AI Engineer & SaaS Architect",
     "url": "https://hardikpoudel.com/about",
     "image": "https://hardikpoudel.com/hardik/hardik_pf.jpg",
-    "email": "hardikdevhubwork@gmail.com",
+    "email": "hardik@hardikpoudel.com",
     "telephone": "+14075646621",
     "address": {
       "@type": "PostalAddress",
