@@ -9,9 +9,9 @@ export const metadata: Metadata = {
   description:
     "Professional website development by Hardik Poudel — modern, fast, and SEO-optimized websites built with Next.js, React, and Tailwind CSS. Responsive design, 90+ Lighthouse scores, and conversion-focused. Hire a freelance web developer today.",
   alternates: {
-    canonical: "https://brandynfisher.com/services/websites",
+    canonical: "https://hardikpoudel.com/services/websites",
     languages: {
-      "en-IN": "https://brandynfisher.com/services/websites",
+      "en-IN": "https://hardikpoudel.com/services/websites",
     },
   },
   keywords: [
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     title: "Custom Website Development | Hardik Poudel",
     description:
       "Professional website development — modern, fast, and SEO-optimized websites that convert visitors into customers. Built with Next.js and React.",
-    url: "https://brandynfisher.com/services/websites",
+    url: "https://hardikpoudel.com/services/websites",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
@@ -51,8 +51,8 @@ export const metadata: Metadata = {
     title: "Custom Website Development | Hardik Poudel",
     description:
       "Professional website development — modern, fast, and SEO-optimized websites that convert visitors into customers.",
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 
@@ -65,7 +65,7 @@ export default function WebsitesServicePage() {
     "provider": {
       "@type": "Person",
       "name": "Hardik Poudel",
-      "url": "https://brandynfisher.com"
+      "url": "https://hardikpoudel.com"
     },
     "areaServed": "Worldwide",
     "description": "High-converting business websites for clinics, restaurants, retail brands, and startups built with Next.js 15, React 19, and Tailwind CSS. 95+ PageSpeed scores and SEO-optimized architecture.",

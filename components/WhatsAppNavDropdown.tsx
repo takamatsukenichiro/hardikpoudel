@@ -12,7 +12,7 @@ export default function WhatsAppNavDropdown() {
 
   // Secure WhatsApp redirect URL — hides raw phone number from GitHub source code
   const whatsappUrl = "/api/whatsapp";
-  const absoluteRedirectUrl = "https://brandynfisher.com/api/whatsapp";
+  const absoluteRedirectUrl = "https://hardikpoudel.com/api/whatsapp";
   
   // Fast, high-reliability QR code image URL
   const qrImageUrl = `https://api.qrserver.com/v1/create-qr-code/?size=280x280&data=${encodeURIComponent(

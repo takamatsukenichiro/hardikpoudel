@@ -9,9 +9,9 @@ export const metadata: Metadata = {
   description:
     "Custom Agentic AI Chatbots and Business Automation workflows built by Hardik Poudel. Autonomous AI agents powered by OpenAI, Claude, LangChain & Vector Databases for 24/7 lead capture, support, and task execution.",
   alternates: {
-    canonical: "https://brandynfisher.com/services/agentic-ai-chatbots",
+    canonical: "https://hardikpoudel.com/services/agentic-ai-chatbots",
     languages: {
-      "en-IN": "https://brandynfisher.com/services/agentic-ai-chatbots",
+      "en-IN": "https://hardikpoudel.com/services/agentic-ai-chatbots",
     },
   },
   keywords: [
@@ -29,13 +29,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Agentic AI Chatbots & Automation Services | Hardik Poudel",
     description: "Custom Agentic AI Chatbots & autonomous workflows to automate customer support, lead capture, and operations.",
-    url: "https://brandynfisher.com/services/agentic-ai-chatbots",
+    url: "https://hardikpoudel.com/services/agentic-ai-chatbots",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "Agentic AI Chatbots & Automation Services — Hardik Poudel",
@@ -47,9 +47,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Agentic AI Chatbots & Automation | Hardik Poudel",
     description: "Custom Agentic AI Chatbots & autonomous workflows to automate customer support, lead capture, and operations.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 
@@ -62,7 +62,7 @@ export default function AgenticAiChatbotsServicePage() {
     "provider": {
       "@type": "Person",
       "name": "Hardik Poudel",
-      "url": "https://brandynfisher.com"
+      "url": "https://hardikpoudel.com"
     },
     "areaServed": "Worldwide",
     "description": "Autonomous conversational AI agents powered by OpenAI GPT-4o, Claude, and Gemini 2.0 with RAG vector search, WhatsApp automation, and CRM integrations.",

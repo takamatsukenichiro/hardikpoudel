@@ -8,11 +8,11 @@ This guide explains how to submit, test, and verify **Classic SEO (Google & Bing
 
 | Purpose | Live URL | File Location |
 | :--- | :--- | :--- |
-| **Short AI Context** | `https://brandynfisher.com/llms.txt` | [`public/llms.txt`](file:///e:/HARDIK-PORTFOLIO/hardik-portfolio/public/llms.txt) |
-| **Full AI Context & API Spec** | `https://brandynfisher.com/llms-full.txt` | [`public/llms-full.txt`](file:///e:/HARDIK-PORTFOLIO/hardik-portfolio/public/llms-full.txt) |
-| **Robots Rules (AI Crawlers)** | `https://brandynfisher.com/robots.txt` | [`app/robots.ts`](file:///e:/HARDIK-PORTFOLIO/hardik-portfolio/app/robots.ts) |
-| **XML Sitemap** | `https://brandynfisher.com/sitemap.xml` | [`app/sitemap.ts`](file:///e:/HARDIK-PORTFOLIO/hardik-portfolio/app/sitemap.ts) |
-| **Autonomous Booking API** | `https://brandynfisher.com/api/book-call` | [`app/api/book-call/route.ts`](file:///e:/HARDIK-PORTFOLIO/hardik-portfolio/app/api/book-call/route.ts) |
+| **Short AI Context** | `https://hardikpoudel.com/llms.txt` | [`public/llms.txt`](file:///e:/HARDIK-PORTFOLIO/hardik-portfolio/public/llms.txt) |
+| **Full AI Context & API Spec** | `https://hardikpoudel.com/llms-full.txt` | [`public/llms-full.txt`](file:///e:/HARDIK-PORTFOLIO/hardik-portfolio/public/llms-full.txt) |
+| **Robots Rules (AI Crawlers)** | `https://hardikpoudel.com/robots.txt` | [`app/robots.ts`](file:///e:/HARDIK-PORTFOLIO/hardik-portfolio/app/robots.ts) |
+| **XML Sitemap** | `https://hardikpoudel.com/sitemap.xml` | [`app/sitemap.ts`](file:///e:/HARDIK-PORTFOLIO/hardik-portfolio/app/sitemap.ts) |
+| **Autonomous Booking API** | `https://hardikpoudel.com/api/book-call` | [`app/api/book-call/route.ts`](file:///e:/HARDIK-PORTFOLIO/hardik-portfolio/app/api/book-call/route.ts) |
 
 ---
 
@@ -21,7 +21,7 @@ This guide explains how to submit, test, and verify **Classic SEO (Google & Bing
 ### Step 1: Add Property
 1. Visit [Google Search Console](https://search.google.com/search-console).
 2. Click **Add Property** and select **URL prefix**.
-3. Enter: `https://brandynfisher.com`
+3. Enter: `https://hardikpoudel.com`
 
 ### Step 2: Submit Sitemap XML
 1. In the left navigation menu, click **Sitemaps**.
@@ -30,7 +30,7 @@ This guide explains how to submit, test, and verify **Classic SEO (Google & Bing
 4. Google will index all 36+ static and dynamic routes.
 
 ### Step 3: Request URL Indexing
-1. Paste `https://brandynfisher.com` into the top search bar in Search Console.
+1. Paste `https://hardikpoudel.com` into the top search bar in Search Console.
 2. Click **Request Indexing** for instant indexing.
 
 ---
@@ -41,7 +41,7 @@ This guide explains how to submit, test, and verify **Classic SEO (Google & Bing
 
 1. Visit [Bing Webmaster Tools](https://www.bing.com/webmasters).
 2. Click **Import from Google Search Console** for 1-click verification.
-3. Verify that `https://brandynfisher.com/sitemap.xml` is submitted.
+3. Verify that `https://hardikpoudel.com/sitemap.xml` is submitted.
 
 ---
 
@@ -50,7 +50,7 @@ This guide explains how to submit, test, and verify **Classic SEO (Google & Bing
 ### Test Prompt 1 (ChatGPT & Perplexity)
 Copy and paste this prompt into [ChatGPT](https://chatgpt.com) or [Perplexity.ai](https://perplexity.ai):
 
-> *"Analyze the full-stack developer portfolio at https://brandynfisher.com/llms.txt — summarize Hardik Poudel's technical skills, case studies, and how I can book a free consultation call with him."*
+> *"Analyze the full-stack developer portfolio at https://hardikpoudel.com/llms.txt — summarize Hardik Poudel's technical skills, case studies, and how I can book a free consultation call with him."*
 
 **Expected Result**:
 The AI engine will fetch `llms.txt`, highlight your Next.js 15, Spring Boot 3, and React Native expertise, quote your case studies (DIETOMOUMI, Dugguz Delight, Super Gearz, PayBridge), and provide your booking link!
@@ -60,7 +60,7 @@ The AI engine will fetch `llms.txt`, highlight your Next.js 15, Spring Boot 3, a
 ## 4. 🔍 How to Test Google Rich Snippets (Structured Data)
 
 1. Open [Google Rich Results Test](https://search.google.com/test/rich-results).
-2. Enter: `https://brandynfisher.com`
+2. Enter: `https://hardikpoudel.com`
 3. Click **Test URL**.
 
 **Expected Result**:
@@ -78,7 +78,7 @@ Green checkmark with **8 Valid Rich Items Detected**:
 Test sending a direct HTTP POST booking request:
 
 ```bash
-curl -X POST https://brandynfisher.com/api/book-call \
+curl -X POST https://hardikpoudel.com/api/book-call \
   -H "Content-Type: application/json" \
   -d '{
     "name": "Jane Smith",

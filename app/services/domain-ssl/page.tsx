@@ -9,9 +9,9 @@ export const metadata: Metadata = {
   description:
     "Secure your online presence with domain setup, SSL certificates, DNS management, DDoS protection, and 24/7 security monitoring by Hardik Poudel. Hire a security-conscious developer.",
   alternates: {
-    canonical: "https://brandynfisher.com/services/domain-ssl",
+    canonical: "https://hardikpoudel.com/services/domain-ssl",
     languages: {
-      "en-IN": "https://brandynfisher.com/services/domain-ssl",
+      "en-IN": "https://hardikpoudel.com/services/domain-ssl",
     },
   },
   keywords: [
@@ -38,13 +38,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Domain & SSL Protection | Hardik Poudel",
     description: "Secure your online presence with domain, SSL, and security monitoring.",
-    url: "https://brandynfisher.com/services/domain-ssl",
+    url: "https://hardikpoudel.com/services/domain-ssl",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "Domain & SSL Protection — Hardik Poudel",
@@ -56,9 +56,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Domain & SSL Protection | Hardik Poudel",
     description: "Secure your online presence with domain, SSL, and security monitoring.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 
@@ -71,7 +71,7 @@ export default function DomainSslServicePage() {
     "provider": {
       "@type": "Person",
       "name": "Hardik Poudel",
-      "url": "https://brandynfisher.com"
+      "url": "https://hardikpoudel.com"
     },
     "areaServed": "Worldwide",
     "description": "Enterprise cloud security hardening, domain DNS, automated SSL renewal, security headers (CSP, HSTS), and Cloudflare DDoS protection.",

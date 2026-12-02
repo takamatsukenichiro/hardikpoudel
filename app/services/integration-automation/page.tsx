@@ -10,10 +10,10 @@ export const metadata: Metadata = {
     "Custom system integration, middleware, API orchestration, and business automation solutions that connect your CRM, payments, databases, communication tools, and business applications.",
   alternates: {
     canonical:
-      "https://brandynfisher.com/services/system-integration-business-automation",
+      "https://hardikpoudel.com/services/system-integration-business-automation",
     languages: {
       "en-IN":
-        "https://brandynfisher.com/services/system-integration-business-automation",
+        "https://hardikpoudel.com/services/system-integration-business-automation",
     },
   },
   keywords: [
@@ -35,13 +35,13 @@ export const metadata: Metadata = {
     description:
       "Connect business systems, APIs, databases, and third-party services through custom middleware and automated workflows.",
     url:
-      "https://brandynfisher.com/services/system-integration-business-automation",
+      "https://hardikpoudel.com/services/system-integration-business-automation",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "System Integration & Business Automation Services — Hardik Poudel",
@@ -54,9 +54,9 @@ export const metadata: Metadata = {
     title: "System Integration & Business Automation | Hardik Poudel",
     description:
       "Custom middleware, API integrations, system synchronization, and automated business workflows.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 
@@ -69,7 +69,7 @@ export default function SystemIntegrationBusinessAutomationPage() {
     provider: {
       "@type": "Person",
       name: "Hardik Poudel",
-      url: "https://brandynfisher.com",
+      url: "https://hardikpoudel.com",
     },
     areaServed: "Worldwide",
     description:

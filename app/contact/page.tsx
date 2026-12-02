@@ -30,22 +30,22 @@ export const metadata: Metadata = {
     "start project freelance developer",
   ],
   alternates: {
-    canonical: "https://brandynfisher.com/contact",
+    canonical: "https://hardikpoudel.com/contact",
     languages: {
-      "en-IN": "https://brandynfisher.com/contact",
+      "en-IN": "https://hardikpoudel.com/contact",
     },
   },
   openGraph: {
     title: "Hire Hardik Poudel — Start Your Project & Contact",
     description:
       "Hire Hardik Poudel as your Full-Stack & AI Engineer. Free 30-minute consultation. Custom websites, mobile apps, and business software.",
-    url: "https://brandynfisher.com/contact",
+    url: "https://hardikpoudel.com/contact",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "Hire Hardik Poudel — Full-Stack & AI Engineer",
@@ -58,9 +58,9 @@ export const metadata: Metadata = {
     title: "Hire Hardik Poudel — Start Your Project & Contact",
     description:
       "Hire Hardik Poudel as your Full-Stack & AI Engineer. Free 30-minute consultation.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 
@@ -70,12 +70,12 @@ export default function ContactPage() {
     "@type": "ContactPage",
     "name": "Hire Hardik Poudel — Project Inquiry & Free Discovery Call",
     "description": "Schedule a free 30-minute discovery call and get a custom estimate for your web application, mobile app, SaaS platform, or business website within 24 hours.",
-    "url": "https://brandynfisher.com/contact",
+    "url": "https://hardikpoudel.com/contact",
     "mainEntity": {
       "@type": "Person",
       "name": "Hardik Poudel",
       "jobTitle": "Full-Stack & AI Engineer",
-      "email": "hardik@brandynfisher.com",
+      "email": "hardikdevhubwork@gmail.com",
       "telephone": "+14075646621",
       "address": {
         "@type": "PostalAddress",
@@ -181,10 +181,10 @@ export default function ContactPage() {
                         <div>
                           <span className="block text-xs font-semibold text-gray-400 uppercase tracking-wider">Direct Email</span>
                           <a
-                            href="mailto:hardik@brandynfisher.com"
+                            href="mailto:hardikdevhubwork@gmail.com"
                             className="font-bold text-white hover:text-[#aaed2e] transition-colors break-all text-xs sm:text-sm"
                           >
-                            hardik@brandynfisher.com
+                            hardikdevhubwork@gmail.com
                           </a>
                         </div>
                       </div>

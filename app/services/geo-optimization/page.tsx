@@ -9,9 +9,9 @@ export const metadata: Metadata = {
   description:
     "Generative Engine Optimization (GEO) by Hardik Poudel. Position your brand as an authoritative source cited directly in Google AI Overviews (SGE), ChatGPT Search, and Perplexity AI responses.",
   alternates: {
-    canonical: "https://brandynfisher.com/services/geo-optimization",
+    canonical: "https://hardikpoudel.com/services/geo-optimization",
     languages: {
-      "en-IN": "https://brandynfisher.com/services/geo-optimization",
+      "en-IN": "https://hardikpoudel.com/services/geo-optimization",
     },
   },
   keywords: [
@@ -30,13 +30,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "GEO & AI Search Optimization Services | Hardik Poudel",
     description: "Generative Engine Optimization (GEO) to get your business cited in Google AI Overviews, ChatGPT & Perplexity.",
-    url: "https://brandynfisher.com/services/geo-optimization",
+    url: "https://hardikpoudel.com/services/geo-optimization",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "GEO & AI Search Optimization Services — Hardik Poudel",
@@ -48,9 +48,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "GEO & AI Search Optimization | Hardik Poudel",
     description: "Generative Engine Optimization (GEO) to get your business cited in Google AI Overviews, ChatGPT & Perplexity.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 
@@ -63,7 +63,7 @@ export default function GeoOptimizationServicePage() {
     "provider": {
       "@type": "Person",
       "name": "Hardik Poudel",
-      "url": "https://brandynfisher.com"
+      "url": "https://hardikpoudel.com"
     },
     "areaServed": "Worldwide",
     "description": "Optimize your business data and website architecture to rank in Google AI Overviews, ChatGPT Search, Perplexity AI, and Claude recommendations.",

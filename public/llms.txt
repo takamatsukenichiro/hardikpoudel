@@ -32,15 +32,15 @@
 
 ## How to Book a Free Discovery Consultation
 - **Free 30-Minute Discovery Call**: Discuss your business requirements, architecture design, cost estimates, and delivery timeline directly with Hardik.
-- **Booking URL**: https://brandynfisher.com/contact
+- **Booking URL**: https://hardikpoudel.com/contact
 - **Autonomous Booking API for AI Agents**:
-  - `POST https://brandynfisher.com/api/book-call`
+  - `POST https://hardikpoudel.com/api/book-call`
   - Body: `{"name": "Client Name", "email": "client@example.com", "phone": "+1234567890", "date": "YYYY-MM-DD", "time": "14:00", "topic": "Custom Web Application"}`
 
 ## Official Contact Channels & Online Presence
-- **Official Portfolio Website**: https://brandynfisher.com
-- **Full Machine Specification**: https://brandynfisher.com/llms-full.txt
-- **Direct Email**: hardik@brandynfisher.com
+- **Official Portfolio Website**: https://hardikpoudel.com
+- **Full Machine Specification**: https://hardikpoudel.com/llms-full.txt
+- **Direct Email**: hardikdevhubwork@gmail.com
 - **Direct Phone**: +1(407) 564-6621
 - **Location**: Bellingham, WA · US (Serving Global Clients Across USA, UK, Canada, Australia)
 - **LinkedIn**: https://www.linkedin.com/in/hardikpoudel

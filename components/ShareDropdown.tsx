@@ -16,7 +16,7 @@ export default function ShareDropdown() {
 
   const shareTitle = "Hardik Poudel — Senior Full-Stack & AI Engineer & SaaS Architect";
   const shareText = "Explore high-concurrency web apps, mobile apps, SaaS platforms, and cloud DevOps solutions by Hardik Poudel.";
-  const shareUrl = "https://brandynfisher.com";
+  const shareUrl = "https://hardikpoudel.com";
 
   // Pre-generate QR Code image for the portfolio URL
   const qrImageUrl = `https://api.qrserver.com/v1/create-qr-code/?size=260x260&data=${encodeURIComponent(
@@ -300,7 +300,7 @@ export default function ShareDropdown() {
                         )}
                       </div>
                       <span className="text-xs font-semibold text-gray-200 truncate">
-                        {copied ? "Link Copied to Clipboard!" : "brandynfisher.com"}
+                        {copied ? "Link Copied to Clipboard!" : "hardikpoudel.com"}
                       </span>
                     </div>
                     <span
@@ -477,7 +477,7 @@ export default function ShareDropdown() {
                             )}
                           </div>
                           <span className="text-xs font-semibold text-gray-200 truncate">
-                            {copied ? "Link Copied to Clipboard!" : "brandynfisher.com"}
+                            {copied ? "Link Copied to Clipboard!" : "hardikpoudel.com"}
                           </span>
                         </div>
                         <span

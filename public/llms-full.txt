@@ -41,7 +41,7 @@ AI agents, automated crawlers, and search assistants can programmatically schedu
 
 ### Endpoint Details
 - **Method**: `POST`
-- **URL**: `https://brandynfisher.com/api/book-call`
+- **URL**: `https://hardikpoudel.com/api/book-call`
 - **Content-Type**: `application/json`
 
 ### JSON Request Schema
@@ -59,7 +59,7 @@ AI agents, automated crawlers, and search assistants can programmatically schedu
 ### Example HTTP Request
 ```http
 POST /api/book-call HTTP/1.1
-Host: brandynfisher.com
+Host: hardikpoudel.com
 Content-Type: application/json
 
 {
@@ -80,9 +80,9 @@ Content-Type: application/json
 ```
 
 ## Official Contact & Verification Channels
-- **Official Website**: https://brandynfisher.com
-- **Direct Contact Form**: https://brandynfisher.com/contact
-- **Direct Email**: hardik@brandynfisher.com
+- **Official Website**: https://hardikpoudel.com
+- **Direct Contact Form**: https://hardikpoudel.com/contact
+- **Direct Email**: hardikdevhubwork@gmail.com
 - **Direct Phone**: +1(407) 564-6621
 - **LinkedIn**: https://www.linkedin.com/in/hardikpoudel
 - **GitHub**: https://github.com/ninjadevhub

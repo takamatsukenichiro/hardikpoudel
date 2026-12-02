@@ -30,22 +30,22 @@ export const metadata: Metadata = {
     "hire experienced developer US",
   ],
   alternates: {
-    canonical: "https://brandynfisher.com/about",
+    canonical: "https://hardikpoudel.com/about",
     languages: {
-      "en-IN": "https://brandynfisher.com/about",
+      "en-IN": "https://hardikpoudel.com/about",
     },
   },
   openGraph: {
     title: "About Hardik Poudel - Full-Stack & AI Engineer & Software Engineer",
     description:
       "Learn about Hardik Poudel - a Full-Stack & AI Engineer with 8+ years of experience building enterprise-grade web, mobile, and desktop applications. Available for hire worldwide.",
-    url: "https://brandynfisher.com/about",
+    url: "https://hardikpoudel.com/about",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "Hardik Poudel — Full-Stack & AI Engineer",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
     title: "About Hardik Poudel - Full-Stack & AI Engineer",
     description:
       "Learn about Hardik Poudel - a Full-Stack & AI Engineer with 8+ years of experience building enterprise-grade applications.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 
@@ -131,9 +131,9 @@ export default function AboutPage() {
     "name": "Hardik Poudel",
     "alternateName": ["Hardik", "Hardik Developer"],
     "jobTitle": "Senior Full-Stack & AI Engineer & SaaS Architect",
-    "url": "https://brandynfisher.com/about",
-    "image": "https://brandynfisher.com/hardik/hardik_pf.jpg",
-    "email": "hardik@brandynfisher.com",
+    "url": "https://hardikpoudel.com/about",
+    "image": "https://hardikpoudel.com/hardik/hardik_pf.jpg",
+    "email": "hardikdevhubwork@gmail.com",
     "telephone": "+14075646621",
     "address": {
       "@type": "PostalAddress",
@@ -220,16 +220,16 @@ export default function AboutPage() {
                 </h2>
                 <div className="space-y-4 text-sm text-gray-500 leading-relaxed">
                   <p>
-                  Over 12 years of building production software has taught me that businesses rarely need just another developer. They need someone who understands how the pieces fit together: application architecture, APIs, integrations, data, authentication, infrastructure, deployment, and the workflows that keep everything running.
+                    With over 8 years of professional software development experience, I've learned that great software goes beyond writing code. It's about understanding business needs, choosing the right technologies, and building reliable solutions that deliver lasting value.
                   </p>
                   <p>
-                  I work independently as a full-Stack & aI Engineer, helping businesses build and connect the systems they depend on. From React and Next.js applications to Python and FastAPI services, REST APIs, webhooks, OAuth, event-driven workflows, and third-party platforms, I focus on solving the underlying technical problem rather than simply writing code.
+                    I work as a Senior Full-Stack Developer, specializing in web applications, cross-platform mobile development, and scalable backend systems. My core expertise includes React, Next.js, React Native, Flutter, Node.js, Python, and C#, supported by modern cloud technologies such as AWS and Azure.
                   </p>
                   <p>
-                  My sweet spot is building reliable software at the intersection of full-stack development, enterprise integrations, automation, and AI. I've worked with platforms including Salesforce/Litify, Filevine, Zendesk, HubSpot, QuickBooks, and other SaaS systems, while also building AI-powered and multi-modal platforms.
+                    My sweet spot is building end-to-end software solutions that combine intuitive user experiences, robust backend architecture, secure APIs, and efficient database management. I also integrate AI capabilities, including AI agents, chatbots, and machine learning, to help businesses build smarter applications and automate complex workflows.
                   </p>
                   <p>
-                  Whether you're launching a new product, automating a complex business process, connecting disconnected systems, or modernizing an existing platform, I bring an end-to-end engineering mindset focused on building software that is scalable, maintainable, and ready for real-world use.
+                    Whether you're launching a new web or mobile application, modernizing an existing platform, or integrating AI into your business, I bring a practical engineering mindset focused on clear communication, clean and maintainable code, scalability, and long-term success.
                   </p>
                 </div>
               </FadeInUp>

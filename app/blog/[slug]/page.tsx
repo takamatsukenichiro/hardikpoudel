@@ -11,7 +11,7 @@ import { notFound } from "next/navigation";
 
 type Props = { params: Promise<{ slug: string }> };
 
-const siteUrl = "https://brandynfisher.com";
+const siteUrl = "https://hardikpoudel.com";
 
 const slugify = (text: string) =>
   text
@@ -232,8 +232,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           alt: `${post.title} — Article by Hardik Poudel`,
         },
       ],
-      site: "@brandynfisher",
-      creator: "@brandynfisher",
+      site: "@hardikpoudel",
+      creator: "@hardikpoudel",
     },
   };
 }

@@ -2,10 +2,10 @@ import React from "react";
 import { faqs } from "@/data/process";
 
 export default function StructuredData() {
-  const websiteUrl = "https://brandynfisher.com";
+  const websiteUrl = "https://hardikpoudel.com";
   const logoUrl = `${websiteUrl}/hardik/hardik_pf.jpg`;
   const profileImageUrl = `${websiteUrl}/hardik/hardik_pf.jpg`;
-  const contactEmail = "hardik@brandynfisher.com";
+  const contactEmail = "hardikdevhubwork@gmail.com";
 
   const logoImageObject = {
     "@type": "ImageObject",

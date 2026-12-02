@@ -10,7 +10,7 @@ import { notFound } from "next/navigation";
 
 type Props = { params: Promise<{ slug: string }> };
 
-const siteUrl = "https://brandynfisher.com";
+const siteUrl = "https://hardikpoudel.com";
 
 const resolveImage = (src: string) => (src.startsWith("http") ? src : `${siteUrl}${src}`);
 
@@ -71,8 +71,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           alt: `${study.title} — ${study.industry} Project`,
         },
       ],
-      site: "@brandynfisher",
-      creator: "@brandynfisher",
+      site: "@hardikpoudel",
+      creator: "@hardikpoudel",
     },
   };
 }

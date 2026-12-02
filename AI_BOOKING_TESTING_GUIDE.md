@@ -1,7 +1,7 @@
 # AI Search & Autonomous Booking — Post-Deployment Testing Guide
 
 > **Hardik Poudel Portfolio Website**  
-> *Target Production URL:* `https://brandynfisher.com`
+> *Target Production URL:* `https://hardikpoudel.com`
 
 ---
 
@@ -31,7 +31,7 @@ Follow these 4 tests to verify that your AI discovery and booking system is work
 ### Test 1: Verify `llms.txt` Live Accessibility
 Once deployed to Vercel, open your browser and navigate to:
 ```
-https://brandynfisher.com/llms.txt
+https://hardikpoudel.com/llms.txt
 ```
 **Expected Result:**  
 You should see a clean plain-text markdown file detailing your services (Websites, Web Apps, SEO, Mobile Apps, DevOps) and listing the booking API endpoint.
@@ -43,7 +43,7 @@ You should see a clean plain-text markdown file detailing your services (Website
 #### A. Test `GET` (OpenAPI Schema Inspection)
 Open your terminal or Postman and run:
 ```bash
-curl -X GET https://brandynfisher.com/api/book-call
+curl -X GET https://hardikpoudel.com/api/book-call
 ```
 **Expected Result:**  
 Returns HTTP 200 with an OpenAPI 3.0 JSON specification describing the `bookConsultationCall` operation.
@@ -51,7 +51,7 @@ Returns HTTP 200 with an OpenAPI 3.0 JSON specification describing the `bookCons
 #### B. Test `POST` (Autonomous Booking Execution)
 Run this cURL command in your terminal to simulate an AI agent submitting a booking on behalf of a client:
 ```bash
-curl -X POST https://brandynfisher.com/api/book-call \
+curl -X POST https://hardikpoudel.com/api/book-call \
   -H "Content-Type: application/json" \
   -d '{
     "name": "AI Test Client",
@@ -76,11 +76,11 @@ Ask Perplexity or ChatGPT (with Web Browsing enabled):
 > *"Search for Hardik Poudel Full-Stack & AI Engineer website. What services does he offer for website building, applications, and SEO, and how can I book a free consultation call with him?"*
 
 **Expected AI Response:**  
-The AI engine will crawl `https://brandynfisher.com`, read the metadata and `llms.txt`, summarize your services (Web, App, SEO), and provide your direct booking link (`/contact` or `/api/book-call`).
+The AI engine will crawl `https://hardikpoudel.com`, read the metadata and `llms.txt`, summarize your services (Web, App, SEO), and provide your direct booking link (`/contact` or `/api/book-call`).
 
 #### B. Testing Autonomous Web Agents (e.g. Claude Computer Use or ChatGPT Web Agent)
 Prompt the agent:
-> *"Go to https://brandynfisher.com/contact and book a free consultation call for an SEO and Web Application project for client 'John Doe' (email: john@example.com) on 2026-08-20 at 2:00 PM."*
+> *"Go to https://hardikpoudel.com/contact and book a free consultation call for an SEO and Web Application project for client 'John Doe' (email: john@example.com) on 2026-08-20 at 2:00 PM."*
 
 **Expected AI Action:**  
 The AI agent navigates to your page, identifies form inputs (`name`, `email`, `date`, `time`, `topic`), fills in the values, clicks **Book Call**, and confirms completion.
@@ -94,7 +94,7 @@ You can create your own custom ChatGPT agent that books meetings directly into y
 1. Go to [OpenAI Custom GPT Builder](https://chatgpt.com/gpts/editor).
 2. Go to the **Actions** section and click **Create new action**.
 3. Set **Schema** to **Import from URL** and enter:
-   `https://brandynfisher.com/api/book-call`
+   `https://hardikpoudel.com/api/book-call`
 4. Now, anyone chatting with your Custom GPT can say:  
    *"Book a web development call with Hardik for next Monday at 11 AM"*  
    and ChatGPT will trigger your portfolio API directly!
@@ -104,9 +104,9 @@ You can create your own custom ChatGPT agent that books meetings directly into y
 ## 📈 Monitoring & Google Indexing
 
 1. **Google Rich Results Test**:  
-   Visit [Rich Results Test](https://search.google.com/test/rich-results) and enter `https://brandynfisher.com`. Verify that `ProfessionalService` and `ReserveAction` are recognized.
+   Visit [Rich Results Test](https://search.google.com/test/rich-results) and enter `https://hardikpoudel.com`. Verify that `ProfessionalService` and `ReserveAction` are recognized.
 2. **Search Console**:  
-   Submit your sitemap `https://brandynfisher.com/sitemap.xml` so Google Search AI Overviews update faster.
+   Submit your sitemap `https://hardikpoudel.com/sitemap.xml` so Google Search AI Overviews update faster.
 
 ---
 

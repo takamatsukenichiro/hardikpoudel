@@ -9,9 +9,9 @@ export const metadata: Metadata = {
   description:
     "web application developer Hardik Poudel building powerful, scalable web apps with secure login, dashboards, real-time features, and payment integration. Built with React, Next.js, and Node.js. Hire me for your SaaS or business app.",
   alternates: {
-    canonical: "https://brandynfisher.com/services/web-apps",
+    canonical: "https://hardikpoudel.com/services/web-apps",
     languages: {
-      "en-IN": "https://brandynfisher.com/services/web-apps",
+      "en-IN": "https://hardikpoudel.com/services/web-apps",
     },
   },
   keywords: [
@@ -40,13 +40,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Custom Business Web Applications | Hardik Poudel",
     description: "Web app developer building powerful, scalable web apps with secure auth, dashboards, and payment integration.",
-    url: "https://brandynfisher.com/services/web-apps",
+    url: "https://hardikpoudel.com/services/web-apps",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "Custom Business Web Applications — Hardik Poudel",
@@ -58,9 +58,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Custom Business Web Applications | Hardik Poudel",
     description: "Web app developer building powerful, scalable web apps with secure auth, dashboards, and payment integration.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 
@@ -73,7 +73,7 @@ export default function WebAppsServicePage() {
     "provider": {
       "@type": "Person",
       "name": "Hardik Poudel",
-      "url": "https://brandynfisher.com"
+      "url": "https://hardikpoudel.com"
     },
     "areaServed": "Worldwide",
     "description": "Full-stack SaaS platforms, admin dashboards, booking engines, and custom business portals built with Next.js, Node.js, Spring Boot 3, and PostgreSQL.",

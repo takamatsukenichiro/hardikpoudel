@@ -35,22 +35,22 @@ export const metadata: Metadata = {
     "enterprise software development",
   ],
   alternates: {
-    canonical: "https://brandynfisher.com/services",
+    canonical: "https://hardikpoudel.com/services",
     languages: {
-      "en-IN": "https://brandynfisher.com/services",
+      "en-IN": "https://hardikpoudel.com/services",
     },
   },
   openGraph: {
     title: "Development Services | Hardik Poudel",
     description:
       "Full-Stack & AI Engineer offering website development, web apps, mobile apps, desktop software, UI/UX design, and domain/SSL protection. End-to-end digital solutions.",
-    url: "https://brandynfisher.com/services",
+    url: "https://hardikpoudel.com/services",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "Development Services — Hardik Poudel",
@@ -63,9 +63,9 @@ export const metadata: Metadata = {
     title: "Development Services | Hardik Poudel",
     description:
       "Full-Stack & AI Engineer offering website development, web apps, mobile apps, desktop software, UI/UX design, and domain/SSL protection.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 

@@ -22,22 +22,22 @@ export const metadata: Metadata = {
     "Texas developer blog",
   ],
   alternates: {
-    canonical: "https://brandynfisher.com/blog",
+    canonical: "https://hardikpoudel.com/blog",
     languages: {
-      "en-IN": "https://brandynfisher.com/blog",
+      "en-IN": "https://hardikpoudel.com/blog",
     },
   },
   openGraph: {
     title: "Blog — Software Engineering & Development Insights | Hardik Poudel",
     description:
       "Expert articles on full-stack development, Spring Boot, Docker, Next.js SEO, microservices architecture, and software engineering from freelance developer Hardik Poudel.",
-    url: "https://brandynfisher.com/blog",
+    url: "https://hardikpoudel.com/blog",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "Blog — Software Engineering & Development Insights | Hardik Poudel",
@@ -50,9 +50,9 @@ export const metadata: Metadata = {
     title: "Blog — Software Engineering & Development Insights | Hardik Poudel",
     description:
       "Expert articles on full-stack development, Spring Boot, Docker, Next.js SEO, microservices architecture, and software engineering.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 

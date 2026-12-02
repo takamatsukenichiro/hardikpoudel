@@ -107,7 +107,7 @@ export async function POST(request: NextRequest) {
               <p>Best regards,<br><strong>Hardik Poudel</strong><br><small style="color: #777;">Full-Stack & AI Engineer & Software Engineer</small></p>
             </div>
             <div class="footer">
-              You are receiving this because you subscribed on <a href="https://brandynfisher.com" style="color: #0a0a0a; font-weight: bold;">brandynfisher.com</a>.
+              You are receiving this because you subscribed on <a href="https://hardikpoudel.com" style="color: #0a0a0a; font-weight: bold;">hardikpoudel.com</a>.
             </div>
           </div>
         </body>

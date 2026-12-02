@@ -690,7 +690,7 @@ export default function AIChatBot() {
         sender: "bot",
         text:
           data.text ||
-          "Hardik's official contact details:\n\n- Email: hardik@brandynfisher.com\n- WhatsApp: Scan QR Code in top navbar to message!\n\n[Explore About Me Page](/about)",
+          "Hardik's official contact details:\n\n- Email: hardikdevhubwork@gmail.com\n- WhatsApp: Scan QR Code in top navbar to message!\n\n[Explore About Me Page](/about)",
         timestamp: formatTime(new Date()),
         hasTyped: false,
       };
@@ -700,7 +700,7 @@ export default function AIChatBot() {
       const botMsg: Message = {
         id: `bot_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`,
         sender: "bot",
-        text: "Hardik's official contact details:\n\n- Email: hardik@brandynfisher.com\n- WhatsApp: Scan QR Code in top navbar to message!\n\n[Explore About Me Page](/about)",
+        text: "Hardik's official contact details:\n\n- Email: hardikdevhubwork@gmail.com\n- WhatsApp: Scan QR Code in top navbar to message!\n\n[Explore About Me Page](/about)",
         timestamp: formatTime(new Date()),
         hasTyped: false,
       };
@@ -1065,7 +1065,7 @@ export default function AIChatBot() {
                 </div>
 
                 <div className="p-3.5 rounded-xl bg-[#16161b] border border-white/10">
-                  <h4 className="text-xs font-bold text-white mb-1">Direct Contact & WhatsApp</h4>
+                  <h4 className="text-xs font-bold text-white mb-1">Direct Contact</h4>
                   <p className="text-[11px] text-gray-400 mb-2 font-medium">Connect with Hardik Poudel directly:</p>
                   <div className="space-y-2 text-xs text-gray-300">
                     <p className="flex items-center gap-2">
@@ -1073,7 +1073,7 @@ export default function AIChatBot() {
                         <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
                         <polyline points="22,6 12,13 2,6" />
                       </svg>
-                      <span>hardik@brandynfisher.com</span>
+                      <span>hardikdevhubwork@gmail.com</span>
                     </p>
                     <p className="flex items-center gap-2">
                     <svg

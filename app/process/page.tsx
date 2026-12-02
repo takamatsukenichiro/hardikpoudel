@@ -29,22 +29,22 @@ export const metadata: Metadata = {
     "agile freelancer methodology",
   ],
   alternates: {
-    canonical: "https://brandynfisher.com/process",
+    canonical: "https://hardikpoudel.com/process",
     languages: {
-      "en-IN": "https://brandynfisher.com/process",
+      "en-IN": "https://hardikpoudel.com/process",
     },
   },
   openGraph: {
     title: "My Proven 5-Step Development Process | Hardik Poudel",
     description:
       "A proven 5-step process from discovery to deployment. See how I deliver projects on time and beyond expectations.",
-    url: "https://brandynfisher.com/process",
+    url: "https://hardikpoudel.com/process",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "My Proven 5-Step Development Process — Hardik Poudel",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
     title: "My Proven 5-Step Development Process | Hardik Poudel",
     description:
       "A proven 5-step process from discovery to deployment. See how I deliver projects on time and beyond expectations.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 const stepImages = [
@@ -148,7 +148,7 @@ export default function ProcessPage() {
       "position": step.stepNumber,
       "name": step.title,
       "text": step.description,
-      "url": "https://brandynfisher.com/process"
+      "url": "https://hardikpoudel.com/process"
     }))
   };
 

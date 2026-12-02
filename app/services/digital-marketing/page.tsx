@@ -9,9 +9,9 @@ export const metadata: Metadata = {
   description:
     "Data-driven Digital Marketing, Google Ads (PPC), Meta Advertising, Conversion Rate Optimization (CRO), and Lead Funnels built by Hardik Poudel to scale business revenue.",
   alternates: {
-    canonical: "https://brandynfisher.com/services/digital-marketing",
+    canonical: "https://hardikpoudel.com/services/digital-marketing",
     languages: {
-      "en-IN": "https://brandynfisher.com/services/digital-marketing",
+      "en-IN": "https://hardikpoudel.com/services/digital-marketing",
     },
   },
   keywords: [
@@ -29,13 +29,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Digital Marketing & Growth Services | Hardik Poudel",
     description: "Data-driven Google Ads, Meta Paid Campaigns, CRO, and Lead Funnels engineered to scale business revenue.",
-    url: "https://brandynfisher.com/services/digital-marketing",
+    url: "https://hardikpoudel.com/services/digital-marketing",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "Digital Marketing & Growth Services — Hardik Poudel",
@@ -47,9 +47,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Digital Marketing & Growth Services | Hardik Poudel",
     description: "Data-driven Google Ads, Meta Paid Campaigns, CRO, and Lead Funnels engineered to scale business revenue.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 
@@ -62,7 +62,7 @@ export default function DigitalMarketingServicePage() {
     "provider": {
       "@type": "Person",
       "name": "Hardik Poudel",
-      "url": "https://brandynfisher.com"
+      "url": "https://hardikpoudel.com"
     },
     "areaServed": "Worldwide",
     "description": "Data-driven Google Ads (PPC), Meta Paid Campaigns, Conversion Rate Optimization (CRO), and automated lead acquisition funnels to predictably scale business revenue.",

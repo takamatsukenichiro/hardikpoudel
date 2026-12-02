@@ -76,15 +76,15 @@ export default function ContactSection() {
           }
         />
 
-        <p className="mt-6 sm:mt-8 text-gray-400 text-xs sm:text-sm md:text-base font-medium tracking-wide text-center max-w-full px-4 whitespace-nowrap overflow-x-auto">
+        {/* <p className="mt-6 sm:mt-8 text-gray-400 text-xs sm:text-sm md:text-base font-medium tracking-wide text-center max-w-full px-4 whitespace-nowrap overflow-x-auto">
           Or email me at{" "}
           <a
-            href="mailto:hardik@brandynfisher.com"
+            href="mailto:hardikdevhubwork@gmail.com"
             className="text-[#aaed2e] hover:text-white transition-colors underline underline-offset-4 font-bold inline-block"
           >
-            hardik@brandynfisher.com
+            hardikdevhubwork@gmail.com
           </a>
-        </p>
+        </p> */}
       </FadeInUp>
     </section>
   );

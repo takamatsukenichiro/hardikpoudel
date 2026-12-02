@@ -16,7 +16,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://brandynfisher.com"),
+  metadataBase: new URL("https://hardikpoudel.com"),
   title: {
     default: "Hardik Poudel | Full-Stack & AI Engineer",
     template: "%s | Hardik Poudel — Full-Stack & AI Engineer",
@@ -148,7 +148,7 @@ export const metadata: Metadata = {
     "freelance software consultant Texas",
     "remote software engineer for hire",
   ],
-  authors: [{ name: "Hardik Poudel", url: "https://brandynfisher.com" }],
+  authors: [{ name: "Hardik Poudel", url: "https://hardikpoudel.com" }],
   creator: "Hardik Poudel",
   publisher: "Hardik Poudel",
   category: "Technology & Software Development",
@@ -173,14 +173,14 @@ export const metadata: Metadata = {
     address: true,
   },
   alternates: {
-    canonical: "https://brandynfisher.com",
+    canonical: "https://hardikpoudel.com",
     languages: {
-      "en-IN": "https://brandynfisher.com",
-      "en-US": "https://brandynfisher.com",
-      "en-GB": "https://brandynfisher.com",
-      "en-CA": "https://brandynfisher.com",
-      "en-AU": "https://brandynfisher.com",
-      "x-default": "https://brandynfisher.com",
+      "en-IN": "https://hardikpoudel.com",
+      "en-US": "https://hardikpoudel.com",
+      "en-GB": "https://hardikpoudel.com",
+      "en-CA": "https://hardikpoudel.com",
+      "en-AU": "https://hardikpoudel.com",
+      "x-default": "https://hardikpoudel.com",
     },
   },
   openGraph: {
@@ -189,18 +189,18 @@ export const metadata: Metadata = {
       "Hire Hardik Poudel — a full-stack & AI Engineer delivering end-to-end digital solutions for startups, SMBs, and enterprises. From custom web & mobile apps to DevOps & cloud deployment. Available worldwide.",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
-    url: "https://brandynfisher.com",
+    url: "https://hardikpoudel.com",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "Hardik Poudel — Full-Stack & AI Engineer | Web, Mobile & DevOps",
         type: "image/png",
       },
       {
-        url: "https://brandynfisher.com/sm-logo.svg",
+        url: "https://hardikpoudel.com/sm-logo.svg",
         width: 512,
         height: 512,
         alt: "Hardik Poudel BF Logo",
@@ -215,14 +215,14 @@ export const metadata: Metadata = {
       "Hire Hardik Poudel — a full-stack & AI Engineer delivering end-to-end digital solutions for startups, SMBs, and enterprises. Web, mobile, DevOps — all under one roof.",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         alt: "Hardik Poudel — Full-Stack & AI Engineer",
         width: 1200,
         height: 630,
       },
     ],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
   robots: {
     index: true,
@@ -257,7 +257,7 @@ export default function RootLayout({
         <meta name="theme-color" content="#aaed2e" />
         <meta name="msapplication-TileColor" content="#aaed2e" />
         <meta name="msapplication-TileImage" content="/hardik/hardik_pf.jpg" />
-        <meta property="og:logo" content="https://brandynfisher.com/hardik/hardik_pf.jpg" />
+        <meta property="og:logo" content="https://hardikpoudel.com/hardik/hardik_pf.jpg" />
         <script
           dangerouslySetInnerHTML={{
             __html: `

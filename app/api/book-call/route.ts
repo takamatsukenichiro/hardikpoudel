@@ -190,7 +190,7 @@ export async function GET() {
       },
       servers: [
         {
-          url: "https://brandynfisher.com",
+          url: "https://hardikpoudel.com",
           description: "Production Server",
         },
       ],

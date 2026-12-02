@@ -9,9 +9,9 @@ export const metadata: Metadata = {
   description:
     "Freelance desktop app developer Hardik Poudel building high-performance software for Windows, macOS, and Linux — built with Electron, Tauri, and React. Internal business tools, POS systems, and professional software. Hire a desktop app developer.",
   alternates: {
-    canonical: "https://brandynfisher.com/services/desktop-apps",
+    canonical: "https://hardikpoudel.com/services/desktop-apps",
     languages: {
-      "en-IN": "https://brandynfisher.com/services/desktop-apps",
+      "en-IN": "https://hardikpoudel.com/services/desktop-apps",
     },
   },
   keywords: [
@@ -38,13 +38,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Desktop Application Development | Hardik Poudel",
     description: "Desktop app developer building high-performance software for Windows, macOS, and Linux.",
-    url: "https://brandynfisher.com/services/desktop-apps",
+    url: "https://hardikpoudel.com/services/desktop-apps",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "Desktop Application Development — Hardik Poudel",
@@ -56,9 +56,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Desktop Application Development | Hardik Poudel",
     description: "Desktop app developer building high-performance software for Windows, macOS, and Linux.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 
@@ -71,7 +71,7 @@ export default function DesktopAppsServicePage() {
     "provider": {
       "@type": "Person",
       "name": "Hardik Poudel",
-      "url": "https://brandynfisher.com"
+      "url": "https://hardikpoudel.com"
     },
     "areaServed": "Worldwide",
     "description": "High-performance cross-platform desktop software for Windows, macOS, and Linux built with Tauri, Electron, React, and SQLite.",

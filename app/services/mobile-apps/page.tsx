@@ -9,9 +9,9 @@ export const metadata: Metadata = {
   description:
     "Mobile app developer Hardik Poudel building cross-platform apps for iOS and Android — one codebase, native performance. Built with React Native and Expo. App Store submission included. Hire a mobile app developer today.",
   alternates: {
-    canonical: "https://brandynfisher.com/services/mobile-apps",
+    canonical: "https://hardikpoudel.com/services/mobile-apps",
     languages: {
-      "en-IN": "https://brandynfisher.com/services/mobile-apps",
+      "en-IN": "https://hardikpoudel.com/services/mobile-apps",
     },
   },
   keywords: [
@@ -39,13 +39,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Mobile App Development | Hardik Poudel",
     description: "Mobile app developer building cross-platform apps for iOS and Android — one codebase, native performance.",
-    url: "https://brandynfisher.com/services/mobile-apps",
+    url: "https://hardikpoudel.com/services/mobile-apps",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "Mobile App Development — Hardik Poudel",
@@ -57,9 +57,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Mobile App Development | Hardik Poudel",
     description: "Mobile app developer building cross-platform apps for iOS and Android — one codebase, native performance.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 
@@ -72,7 +72,7 @@ export default function MobileAppsServicePage() {
     "provider": {
       "@type": "Person",
       "name": "Hardik Poudel",
-      "url": "https://brandynfisher.com"
+      "url": "https://hardikpoudel.com"
     },
     "areaServed": "Worldwide",
     "description": "High-performance iOS and Android mobile applications built with React Native and Expo. Seamless App Store and Google Play Store submission.",

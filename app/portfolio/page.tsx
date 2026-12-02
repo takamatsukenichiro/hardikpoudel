@@ -30,22 +30,22 @@ export const metadata: Metadata = {
     "web development portfolio US",
   ],
   alternates: {
-    canonical: "https://brandynfisher.com/portfolio",
+    canonical: "https://hardikpoudel.com/portfolio",
     languages: {
-      "en-IN": "https://brandynfisher.com/portfolio",
+      "en-IN": "https://hardikpoudel.com/portfolio",
     },
   },
   openGraph: {
     title: "Portfolio — Full-Stack & AI Engineer Projects | Hardik Poudel",
     description:
       "Explore real projects — fintech platforms, healthcare systems, e-commerce, and EdTech — built by freelance developer Hardik Poudel.",
-    url: "https://brandynfisher.com/portfolio",
+    url: "https://hardikpoudel.com/portfolio",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "Hardik Poudel Portfolio — Full-Stack & AI Engineer Projects",
@@ -58,9 +58,9 @@ export const metadata: Metadata = {
     title: "Portfolio — Full-Stack & AI Engineer Projects | Hardik Poudel",
     description:
       "Explore real projects — fintech, healthcare, e-commerce, and EdTech — built by freelance developer Hardik Poudel.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 
@@ -70,7 +70,7 @@ export default function PortfolioPage() {
     "@type": "CollectionPage",
     "name": "Verified Case Studies & Client Software Portfolio — Hardik Poudel",
     "description": "Explore custom business software, doctor practice platforms, restaurant ordering systems, sports e-commerce stores, and high-concurrency fintech microservices built by Hardik Poudel.",
-    "url": "https://brandynfisher.com/portfolio",
+    "url": "https://hardikpoudel.com/portfolio",
     "mainEntity": {
       "@type": "ItemList",
       "itemListElement": [
@@ -78,25 +78,25 @@ export default function PortfolioPage() {
           "@type": "ListItem",
           "position": 1,
           "name": "DIETOMOUMI — Doctor & Dietitian Practice Platform",
-          "url": "https://brandynfisher.com/portfolio/dietomoumi-dietation-doctor"
+          "url": "https://hardikpoudel.com/portfolio/dietomoumi-dietation-doctor"
         },
         {
           "@type": "ListItem",
           "position": 2,
           "name": "Dugguz Delight — Restaurant Online Ordering & Table Reservation System",
-          "url": "https://brandynfisher.com/portfolio/dugguz-delight-restaurant"
+          "url": "https://hardikpoudel.com/portfolio/dugguz-delight-restaurant"
         },
         {
           "@type": "ListItem",
           "position": 3,
           "name": "Super Gearz — Sports & Retail E-Commerce Platform",
-          "url": "https://brandynfisher.com/portfolio/super-gearz-sports-ecommerce"
+          "url": "https://hardikpoudel.com/portfolio/super-gearz-sports-ecommerce"
         },
         {
           "@type": "ListItem",
           "position": 4,
           "name": "PayBridge Solutions — High-Concurrency FinTech Payment Gateway",
-          "url": "https://brandynfisher.com/portfolio/fintech-payment-platform"
+          "url": "https://hardikpoudel.com/portfolio/fintech-payment-platform"
         }
       ]
     }

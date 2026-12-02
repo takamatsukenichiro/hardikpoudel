@@ -9,9 +9,9 @@ export const metadata: Metadata = {
   description:
     "Professional UI/UX design services by Hardik Poudel — wireframes, prototypes, and design systems in Figma. Beautiful, user-centered interfaces that convert. Hire a UI/UX designer.",
   alternates: {
-    canonical: "https://brandynfisher.com/services/ui-ux-design",
+    canonical: "https://hardikpoudel.com/services/ui-ux-design",
     languages: {
-      "en-IN": "https://brandynfisher.com/services/ui-ux-design",
+      "en-IN": "https://hardikpoudel.com/services/ui-ux-design",
     },
   },
   keywords: [
@@ -38,13 +38,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "UI/UX Design Services | Hardik Poudel",
     description: "Professional UI/UX design — wireframes, prototypes, and design systems in Figma.",
-    url: "https://brandynfisher.com/services/ui-ux-design",
+    url: "https://hardikpoudel.com/services/ui-ux-design",
     type: "website",
     siteName: "Hardik Poudel — Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "UI/UX Design Services — Hardik Poudel",
@@ -56,9 +56,9 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "UI/UX Design Services | Hardik Poudel",
     description: "Professional UI/UX design — wireframes, prototypes, and design systems in Figma.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 
@@ -71,7 +71,7 @@ export default function UiUxDesignServicePage() {
     "provider": {
       "@type": "Person",
       "name": "Hardik Poudel",
-      "url": "https://brandynfisher.com"
+      "url": "https://hardikpoudel.com"
     },
     "areaServed": "Worldwide",
     "description": "User-focused UI/UX design with persona development, wireframing, clickable Figma interactive prototypes, and design systems for web and mobile.",

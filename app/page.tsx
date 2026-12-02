@@ -37,33 +37,33 @@ export const metadata: Metadata = {
     "full-stack development services",
   ],
   alternates: {
-    canonical: "https://brandynfisher.com",
+    canonical: "https://hardikpoudel.com",
     languages: {
-      "en-IN": "https://brandynfisher.com",
-      "en-US": "https://brandynfisher.com",
-      "en-GB": "https://brandynfisher.com",
-      "en-CA": "https://brandynfisher.com",
-      "en-AU": "https://brandynfisher.com",
-      "x-default": "https://brandynfisher.com",
+      "en-IN": "https://hardikpoudel.com",
+      "en-US": "https://hardikpoudel.com",
+      "en-GB": "https://hardikpoudel.com",
+      "en-CA": "https://hardikpoudel.com",
+      "en-AU": "https://hardikpoudel.com",
+      "x-default": "https://hardikpoudel.com",
     },
   },
   openGraph: {
     title: "Hardik Poudel | Full-Stack & AI Engineer",
     description:
       "Hire Hardik Poudel - Full-Stack & AI Engineer delivering scalable web apps, mobile apps, SaaS, and DevOps cloud deployments worldwide.",
-    url: "https://brandynfisher.com",
+    url: "https://hardikpoudel.com",
     type: "website",
     siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
-        url: "https://brandynfisher.com/hardik/hardik_pf.jpg",
+        url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
         alt: "Hardik Poudel — Full-Stack & AI Engineer",
       },
       {
-        url: "https://brandynfisher.com/sm-logo.svg",
+        url: "https://hardikpoudel.com/sm-logo.svg",
         width: 512,
         height: 512,
         alt: "Hardik Poudel SM Logo",
@@ -75,9 +75,9 @@ export const metadata: Metadata = {
     title: "Hardik Poudel | Full-Stack & AI Engineer",
     description:
       "Hire Hardik Poudel - Top rated Full-Stack & AI Engineer delivering end-to-end web, mobile, and cloud software solutions.",
-    images: ["https://brandynfisher.com/hardik/hardik_pf.jpg"],
-    site: "@brandynfisher",
-    creator: "@brandynfisher",
+    images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
+    site: "@hardikpoudel",
+    creator: "@hardikpoudel",
   },
 };
 

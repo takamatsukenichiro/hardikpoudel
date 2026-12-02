@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = "https://brandynfisher.com";
+  const baseUrl = "https://hardikpoudel.com";
 
   return {
     rules: [
