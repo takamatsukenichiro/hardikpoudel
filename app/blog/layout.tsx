@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Blog — Software Engineering, Web Development & DevOps Insights",
+  title: "Blog - Software Engineering, Web Development & DevOps Insights",
   description:
-    "Read expert articles on full-stack web development, Spring Boot performance, Docker production best practices, Next.js SEO, microservices architecture, and software engineering from Hardik Poudel — a Full-Stack & AI Engineer.",
+    "Read expert articles on full-stack web development, Spring Boot performance, Docker production best practices, Next.js SEO, microservices architecture, and software engineering from Hardik Poudel - a Full-Stack & AI Engineer.",
   keywords: [
     "software engineering blog",
     "full-stack development articles",
@@ -28,26 +28,26 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Blog — Software Engineering & Development Insights | Hardik Poudel",
+    title: "Blog - Software Engineering & Development Insights | Hardik Poudel",
     description:
       "Expert articles on full-stack development, Spring Boot, Docker, Next.js SEO, microservices architecture, and software engineering from freelance developer Hardik Poudel.",
     url: "https://hardikpoudel.com/blog",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "Blog — Software Engineering & Development Insights | Hardik Poudel",
+        alt: "Blog - Software Engineering & Development Insights | Hardik Poudel",
         type: "image/png",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Blog — Software Engineering & Development Insights | Hardik Poudel",
+    title: "Blog - Software Engineering & Development Insights | Hardik Poudel",
     description:
       "Expert articles on full-stack development, Spring Boot, Docker, Next.js SEO, microservices architecture, and software engineering.",
     images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],

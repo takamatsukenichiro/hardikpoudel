@@ -50,7 +50,7 @@ This guide explains how to submit, test, and verify **Classic SEO (Google & Bing
 ### Test Prompt 1 (ChatGPT & Perplexity)
 Copy and paste this prompt into [ChatGPT](https://chatgpt.com) or [Perplexity.ai](https://perplexity.ai):
 
-> *"Analyze the full-stack developer portfolio at https://hardikpoudel.com/llms.txt — summarize Hardik Poudel's technical skills, case studies, and how I can book a free consultation call with him."*
+> *"Analyze the full-stack developer portfolio at https://hardikpoudel.com/llms.txt - summarize Hardik Poudel's technical skills, case studies, and how I can book a free consultation call with him."*
 
 **Expected Result**:
 The AI engine will fetch `llms.txt`, highlight your Next.js 15, Spring Boot 3, and React Native expertise, quote your case studies (DIETOMOUMI, Dugguz Delight, Super Gearz, PayBridge), and provide your booking link!

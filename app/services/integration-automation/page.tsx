@@ -37,14 +37,14 @@ export const metadata: Metadata = {
     url:
       "https://hardikpoudel.com/services/system-integration-business-automation",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "System Integration & Business Automation Services — Hardik Poudel",
+        alt: "System Integration & Business Automation Services - Hardik Poudel",
         type: "image/png",
       },
     ],

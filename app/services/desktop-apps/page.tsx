@@ -5,9 +5,9 @@ import InquiryPopup from "@/components/ui/InquiryPopup";
 import { FadeInUp, StaggerContainer, StaggerItem } from "@/components/ui/MotionWrappers";
 
 export const metadata: Metadata = {
-  title: "Freelance Custom Desktop Application Development — Windows, Mac & Linux",
+  title: "Freelance Custom Desktop Application Development - Windows, Mac & Linux",
   description:
-    "Freelance desktop app developer Hardik Poudel building high-performance software for Windows, macOS, and Linux — built with Electron, Tauri, and React. Internal business tools, POS systems, and professional software. Hire a desktop app developer.",
+    "Freelance desktop app developer Hardik Poudel building high-performance software for Windows, macOS, and Linux - built with Electron, Tauri, and React. Internal business tools, POS systems, and professional software. Hire a desktop app developer.",
   alternates: {
     canonical: "https://hardikpoudel.com/services/desktop-apps",
     languages: {
@@ -40,14 +40,14 @@ export const metadata: Metadata = {
     description: "Desktop app developer building high-performance software for Windows, macOS, and Linux.",
     url: "https://hardikpoudel.com/services/desktop-apps",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "Desktop Application Development — Hardik Poudel",
+        alt: "Desktop Application Development - Hardik Poudel",
         type: "image/png",
       },
     ],
@@ -126,7 +126,7 @@ export default function DesktopAppsServicePage() {
               </span>
             </h1>
             <p className="text-gray-400 text-sm sm:text-base leading-relaxed max-w-xl mb-8">
-              High-performance desktop applications for Windows, macOS, and Linux — perfect for internal business tools, data processing, and professional software.
+              High-performance desktop applications for Windows, macOS, and Linux - perfect for internal business tools, data processing, and professional software.
             </p>
             <InquiryPopup trigger={<button className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full font-bold text-[#0a0a0a] text-sm transition-all duration-200 hover:scale-105 active:scale-95" style={{ background: "#aaed2e" }}>Start Your Desktop Project</button>} />
           </FadeInUp>
@@ -141,13 +141,13 @@ export default function DesktopAppsServicePage() {
                 Step 1
               </span>
               <h2 className="font-black uppercase text-[#0a0a0a] text-3xl sm:text-4xl mb-4">CLIENT REQUIREMENTS</h2>
-              <p className="text-gray-500 text-sm leading-relaxed max-w-2xl">Desktop apps have unique needs — hardware access, offline mode, and native OS integration.</p>
+              <p className="text-gray-500 text-sm leading-relaxed max-w-2xl">Desktop apps have unique needs - hardware access, offline mode, and native OS integration.</p>
             </FadeInUp>
             <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {[
-                { title: "Target Platforms", desc: "Windows, macOS, Linux — or all three? Minimum OS versions and hardware requirements." },
+                { title: "Target Platforms", desc: "Windows, macOS, Linux - or all three? Minimum OS versions and hardware requirements." },
                 { title: "Offline Requirements", desc: "Does the app need to work fully offline? Local database, background sync, and data conflict resolution." },
-                { title: "Hardware Integration", desc: "Serial ports, USB devices, printers, scanners — what hardware does the app need to access?" },
+                { title: "Hardware Integration", desc: "Serial ports, USB devices, printers, scanners - what hardware does the app need to access?" },
                 { title: "Data & Storage", desc: "Local file management, database size, import/export formats, and data encryption needs." },
                 { title: "Distribution", desc: "Direct download, Microsoft Store, Mac App Store, or Linux package managers?" },
                 { title: "Update Strategy", desc: "Auto-updates, manual updates, or OTA? Frequency and rollback requirements." },
@@ -206,7 +206,7 @@ export default function DesktopAppsServicePage() {
                 Step 3
               </span>
               <h2 className="font-black uppercase text-[#0a0a0a] text-3xl sm:text-4xl mb-4">DEVELOPMENT PROCESS</h2>
-              <p className="text-gray-500 text-sm leading-relaxed max-w-2xl">From design approval to packaged desktop application — structured, tested, and ready to distribute.</p>
+              <p className="text-gray-500 text-sm leading-relaxed max-w-2xl">From design approval to packaged desktop application - structured, tested, and ready to distribute.</p>
             </FadeInUp>
             <StaggerContainer className="space-y-6">
               {process.map((item, i) => (
@@ -248,7 +248,7 @@ export default function DesktopAppsServicePage() {
           <div className="container-xl">
             <FadeInUp>
               <h2 className="font-black uppercase text-white leading-[0.92] mb-6" style={{ fontSize: "clamp(2rem, 5vw, 3rem)" }}>READY TO BUILD DESKTOP SOFTWARE?</h2>
-              <p className="text-gray-400 text-sm mb-8 max-w-md mx-auto">From internal tools to commercial products — let&apos;s build something powerful.</p>
+              <p className="text-gray-400 text-sm mb-8 max-w-md mx-auto">From internal tools to commercial products - let&apos;s build something powerful.</p>
               <InquiryPopup trigger={<button className="inline-flex items-center gap-2.5 px-8 py-4 rounded-full font-bold text-sm text-[#0a0a0a] transition-all duration-200 hover:scale-105 active:scale-95" style={{ background: "#aaed2e" }}>Get in Touch</button>} />
             </FadeInUp>
           </div>

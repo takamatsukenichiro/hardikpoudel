@@ -1,4 +1,4 @@
-# AI Search & Autonomous Booking — Post-Deployment Testing Guide
+# AI Search & Autonomous Booking - Post-Deployment Testing Guide
 
 > **Hardik Poudel Portfolio Website**  
 > *Target Production URL:* `https://hardikpoudel.com`

@@ -149,7 +149,7 @@ export async function POST(request: NextRequest) {
       subject:
         "New Call Booking from " +
         name +
-        " — " +
+        " - " +
         date +
         " at " +
         time,
@@ -161,7 +161,7 @@ export async function POST(request: NextRequest) {
     await transporter.sendMail({
       from: fromAddress,
       to: email,
-      subject: "Your Free Call is Confirmed — " + date + " at " + time,
+      subject: "Your Free Call is Confirmed - " + date + " at " + time,
       html: clientHtml,
     });
 
@@ -183,7 +183,7 @@ export async function GET() {
     {
       openapi: "3.0.0",
       info: {
-        title: "Hardik Poudel — AI Call Booking API",
+        title: "Hardik Poudel - AI Call Booking API",
         description:
           "API endpoint for scheduling a free 30-minute consultation call with Hardik Poudel for custom website development, mobile apps, SaaS, and SEO services.",
         version: "1.0.0",

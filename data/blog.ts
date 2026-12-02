@@ -19,7 +19,7 @@ Unlike static chatbots, an Agentic AI Assistant possesses:
 - **Autonomous Planning**: Decomposing complex user goals into a sequence of discrete, observable actions instead of returning a single canned response.
 - **Self-Correction**: Detecting failed tool calls and retrying with adjusted parameters before surfacing errors to the user.
 
-> A genuinely agentic system does not just answer — it acts, verifies, and iterates until the user's goal is satisfied.
+> A genuinely agentic system does not just answer - it acts, verifies, and iterates until the user's goal is satisfied.
 
 ## Architecture Overview
 
@@ -113,7 +113,7 @@ Treat the assistant like any production workload:
 ## Key Takeaways for Production
 
 - Start with a narrow, well-defined tool surface; expand only as user flows prove out.
-- Stream everything — buffering kills the UX.
+- Stream everything - buffering kills the UX.
 - Persist context, audit content, and rate-limit aggressively.
 - Measure token cost per resolved goal, not per turn.`,
     category: "AI Engineering",
@@ -130,16 +130,16 @@ Treat the assistant like any production workload:
     slug: "microservices-vs-monolith-2026",
     title: "Microservices vs Monolith in 2026: The Complete Architectural Framework",
     excerpt:
-      "The monolith vs microservices debate isn't black and white. Here is a practical framework for deciding which architecture fits your software scale — with cost and SLA analysis.",
+      "The monolith vs microservices debate isn't black and white. Here is a practical framework for deciding which architecture fits your software scale - with cost and SLA analysis.",
     content: `The debate between microservices and monolithic architecture has reached a mature consensus in 2026: earn your complexity, don't start with it.
 
 ## The 2026 Reality Check
 
-Frameworks like Spring Boot, NestJS, and Next.js have made single-process applications dramatically more capable. At the same time, managed platforms (Kubernetes, serverless, Dapr) made distributed systems easier to run — but never easier to **reason about**. The cost curve of distribution has not moved; it has merely been deferred.
+Frameworks like Spring Boot, NestJS, and Next.js have made single-process applications dramatically more capable. At the same time, managed platforms (Kubernetes, serverless, Dapr) made distributed systems easier to run - but never easier to **reason about**. The cost curve of distribution has not moved; it has merely been deferred.
 
 ## What Is a Modular Monolith?
 
-A modular monolith is a single deployable application with hard, language-enforced boundaries between business modules. Modules communicate through explicit interfaces — not through shared mutable state.
+A modular monolith is a single deployable application with hard, language-enforced boundaries between business modules. Modules communicate through explicit interfaces - not through shared mutable state.
 
 \`\`\`java
 public interface OrderService {
@@ -157,9 +157,9 @@ A monolithic architecture is still the right choice for:
 - **Early-stage startups** where speed to market matters most.
 - **Small engineering teams** (fewer than 10 developers) that cannot justify cross-service overhead.
 - **Monolithic domains** with high transactional integrity, such as core ledger operations.
-- **Teams without operational maturity** — no dedicated SRE, immature observability, or single-region deployments.
+- **Teams without operational maturity** - no dedicated SRE, immature observability, or single-region deployments.
 
-Modern modular monoliths — engineered with clear domain boundaries — power massive enterprise workloads at Shopify, Basecamp, and GitHub.
+Modern modular monoliths - engineered with clear domain boundaries - power massive enterprise workloads at Shopify, Basecamp, and GitHub.
 
 ## When to Transition to Microservices
 
@@ -194,7 +194,7 @@ Plan SLOs per critical path, not per service.
 
 ## Team Topology & Conway's Law
 
-Systems mirror communication structures. If your organization is a single team, a single deployable is the honest architecture. Split services only when teams can take end-to-end ownership of a bounded domain — otherwise you inherit all the distributed cost with none of the autonomy benefit.
+Systems mirror communication structures. If your organization is a single team, a single deployable is the honest architecture. Split services only when teams can take end-to-end ownership of a bounded domain - otherwise you inherit all the distributed cost with none of the autonomy benefit.
 
 ## Migration Strategy: The Strangler Fig
 
@@ -210,7 +210,7 @@ Never rewrite from scratch. Extract capabilities incrementally:
 
 - **Shopify**: Runs a modular monolith for core commerce while decomposing edge capabilities (search, checkout) into services.
 - **Basecamp**: Operates a famously productive monolithic architecture with 30+ engineers serving millions of users.
-- **GitHub**: Migrated incrementally from a Rails monolith to a service-oriented model over years — not months.
+- **GitHub**: Migrated incrementally from a Rails monolith to a service-oriented model over years - not months.
 
 ## Anti-Patterns to Avoid
 
@@ -229,7 +229,7 @@ Ask these questions in order:
 
 ## Conclusion
 
-Start modular, stay monolith as long as the numbers allow, and extract services surgically when a specific constraint — scaling, ownership, or isolation — forces the move. The winning architecture is the one your team can reason about at 3 AM.`,
+Start modular, stay monolith as long as the numbers allow, and extract services surgically when a specific constraint - scaling, ownership, or isolation - forces the move. The winning architecture is the one your team can reason about at 3 AM.`,
     category: "Architecture",
     date: "2026-06-15",
     readTime: "12 min read",
@@ -244,7 +244,7 @@ Start modular, stay monolith as long as the numbers allow, and extract services 
     slug: "spring-boot-performance-tuning",
     title: "Spring Boot Performance Tuning: From 200ms to 12ms High-Concurrency Throughput",
     excerpt:
-      "A step-by-step guide to optimizing Spring Boot application performance — covering HikariCP connection pooling, Redis caching, JVM GC tuning, and Virtual Threads.",
+      "A step-by-step guide to optimizing Spring Boot application performance - covering HikariCP connection pooling, Redis caching, JVM GC tuning, and Virtual Threads.",
     content: `Performance is a core product feature. Here is how we optimized a high-concurrency Spring Boot backend API from a 200ms latency p99 down to sub-12ms.
 
 ## The Starting Point: 200ms p99
@@ -304,7 +304,7 @@ Optimized HikariCP formulas:
 MaximumPoolSize = (CPU cores * 2) + effective_spindle_count
 \`\`\`
 
-For a 4-core instance with fast SSD storage, that is **9-12 connections** — not 50. Oversized pools degrade under contention because waiting threads pile up behind row locks.
+For a 4-core instance with fast SSD storage, that is **9-12 connections** - not 50. Oversized pools degrade under contention because waiting threads pile up behind row locks.
 
 ## 4. JVM Garbage Collection Tuning
 
@@ -365,12 +365,12 @@ public Order getOrder(@PathVariable String id) {
     slug: "docker-production-best-practices",
     title: "Docker & Kubernetes in Production: 10 Costly Mistakes & Zero-Downtime Fixes",
     excerpt:
-      "From running containers as root to missing health checks, these are the most common DevOps mistakes in production — and how to fix each one with Dockerfile blueprints.",
+      "From running containers as root to missing health checks, these are the most common DevOps mistakes in production - and how to fix each one with Dockerfile blueprints.",
     content: `Docker simplifies application packaging, but running containers securely in Kubernetes production requires strict discipline.
 
 ## Why Containers Fail in Production
 
-Most production incidents from containers are not Docker bugs — they are decisions made at the Dockerfile and manifest layer. Here are the ten costliest mistakes and their zero-downtime fixes.
+Most production incidents from containers are not Docker bugs - they are decisions made at the Dockerfile and manifest layer. Here are the ten costliest mistakes and their zero-downtime fixes.
 
 ## 1. Never Run as Root
 
@@ -444,7 +444,7 @@ resources:
 \`\`\`
 
 - **Requests** reserve capacity and drive the scheduler.
-- **Limits** stop runaway usage — but leave headroom for JVM and runtime overhead.
+- **Limits** stop runaway usage - but leave headroom for JVM and runtime overhead.
 
 ## 6. Configure Pod Disruption Budgets
 
@@ -505,7 +505,7 @@ strategy:
 
 - Export container metrics (CPU, memory, restarts, OOM kills) to Prometheus.
 - Centralize logs with Loki or the cloud log store.
-- Alert on crash-loop backoffs, OOMKills, and probe failures — not just on "pod down."
+- Alert on crash-loop backoffs, OOMKills, and probe failures - not just on "pod down."
 
 ## The Professional Baseline
 
@@ -532,7 +532,7 @@ Docker and Kubernetes do not make applications resilient by accident. The discip
     slug: "nextjs-seo-complete-guide",
     title: "The Complete Next.js 15 & GEO/SEO Masterclass for 2026",
     excerpt:
-      "Everything you need to rank #1 on Google and AI Engines (ChatGPT & Perplexity) — metadata API, JSON-LD structured schema, and Core Web Vitals optimization.",
+      "Everything you need to rank #1 on Google and AI Engines (ChatGPT & Perplexity) - metadata API, JSON-LD structured schema, and Core Web Vitals optimization.",
     content: `Search engine optimization is no longer just about Google bots. In 2026, Generative Engine Optimization (GEO) ensures AI search tools like ChatGPT and Perplexity reference your digital platform.
 
 ## The New Search Landscape
@@ -548,7 +548,7 @@ Next.js provides a typed Metadata API for every route:
 
 \`\`\`typescript
 export const metadata: Metadata = {
-  title: "Hardik Poudel — Full-Stack & AI Engineer",
+  title: "Hardik Poudel - Full-Stack & AI Engineer",
   description: "Building production-grade web apps with Next.js & Spring Boot.",
   openGraph: { title: "...", description: "..." },
   twitter: { card: "summary_large_image" },
@@ -572,13 +572,13 @@ Provide machine-readable schema for products, software services, and professiona
 }
 \`\`\`
 
-Validate every schema with the Rich Results Test — malformed JSON-LD is worse than none.
+Validate every schema with the Rich Results Test - malformed JSON-LD is worse than none.
 
 ## 3. Server Components First
 
 Next.js Server Components eliminate client-side rendering delay, presenting indexable HTML instantly:
 
-- Content is in the initial HTML payload — no hydration required for crawling.
+- Content is in the initial HTML payload - no hydration required for crawling.
 - Streaming enables progressive rendering of above-the-fold content.
 - Avoid client-only data fetching for anything that should be indexed.
 
@@ -603,13 +603,13 @@ Expose your content map explicitly:
 
 - Generate \`app/sitemap.ts\` dynamically from your content collections.
 - Keep \`robots.txt\` simple: allow crawl, point at the sitemap.
-- Add \`noindex\` only where genuinely appropriate — never by default.
+- Add \`noindex\` only where genuinely appropriate - never by default.
 
 ## 6. GEO: Being Referenced by AI Engines
 
 AI engines cite what they can reliably parse. To get referenced:
 
-- Answer questions in the **first paragraph** — the model extracts answers, not promises.
+- Answer questions in the **first paragraph** - the model extracts answers, not promises.
 - Use clean, semantic headings and short, quotable paragraphs.
 - Add FAQ blocks with question-based headings.
 - Keep factual claims specific and consistent across pages; contradictions erode trust signals.
@@ -630,7 +630,7 @@ Experience, Expertise, Authoritativeness, and Trust are now machine-read:
 
 ## Conclusion
 
-Ranking in 2026 is a two-front war: fast, well-structured pages for crawlers, and clear, quotable content for AI engines. Next.js gives you both — if you treat metadata, schema, and Core Web Vitals as production requirements rather than afterthoughts.`,
+Ranking in 2026 is a two-front war: fast, well-structured pages for crawlers, and clear, quotable content for AI engines. Next.js gives you both - if you treat metadata, schema, and Core Web Vitals as production requirements rather than afterthoughts.`,
     category: "Frontend",
     date: "2026-03-05",
     readTime: "9 min read",
@@ -699,7 +699,7 @@ public void onOrder(Order order) {
 \`\`\`
 
 - Each partition is consumed by exactly one member of the group.
-- Rebalance happens when members join or leave — keep processing idempotent.
+- Rebalance happens when members join or leave - keep processing idempotent.
 - Configure \`max.poll.interval.ms\` to avoid losing the lease during slow processing.
 
 ## Schema Registry
@@ -752,7 +752,7 @@ The same code runs against a local broker or a managed Kafka cluster.
 
 ## Conclusion
 
-Kafka rewards those who respect its primitives: partition keys, consumer groups, and schema discipline. Nail those and you get a stream that scales, replays, and survives failures — the backbone of modern real-time systems.`,
+Kafka rewards those who respect its primitives: partition keys, consumer groups, and schema discipline. Nail those and you get a stream that scales, replays, and survives failures - the backbone of modern real-time systems.`,
     category: "Database",
     date: "2026-02-18",
     readTime: "12 min read",

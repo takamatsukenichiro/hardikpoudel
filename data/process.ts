@@ -20,7 +20,7 @@ export const processSteps: ProcessStep[] = [
     stepNumber: 2,
     title: "UI/UX Design",
     description:
-      "My design phase transforms strategy into visual reality. I create wireframes, interactive prototypes, and high-fidelity designs that are both beautiful and user-centred — validated through real user feedback.",
+      "My design phase transforms strategy into visual reality. I create wireframes, interactive prototypes, and high-fidelity designs that are both beautiful and user-centred - validated through real user feedback.",
     deliverables: [
       "User personas and journey maps",
       "Wireframes and information architecture",
@@ -48,7 +48,7 @@ export const processSteps: ProcessStep[] = [
     stepNumber: 4,
     title: "Deployment & Launch",
     description:
-      "I handle the entire deployment pipeline — Docker containerization, CI/CD, cloud infrastructure, domain setup, DNS configuration, SSL/TLS certificates, and performance optimization. Zero-downtime launches guaranteed.",
+      "I handle the entire deployment pipeline - Docker containerization, CI/CD, cloud infrastructure, domain setup, DNS configuration, SSL/TLS certificates, and performance optimization. Zero-downtime launches guaranteed.",
     deliverables: [
       "Dockerized application",
       "CI/CD pipeline (GitHub Actions)",
@@ -62,7 +62,7 @@ export const processSteps: ProcessStep[] = [
     stepNumber: 5,
     title: "Support & Evolution",
     description:
-      "Post-launch, I provide ongoing monitoring, bug fixes, performance optimization, and feature additions. Your product evolves with your business needs — I'm always just a message away.",
+      "Post-launch, I provide ongoing monitoring, bug fixes, performance optimization, and feature additions. Your product evolves with your business needs - I'm always just a message away.",
     deliverables: [
       "Monitoring and alerting setup",
       "Bug fixes and security patches",
@@ -84,7 +84,7 @@ export const faqs = [
     id: "q2",
     question: "Do you work with startups or only enterprises?",
     answer:
-      "I work with everyone — from early-stage startups building their MVP to established enterprises modernizing their systems. As a full-stack engineer, my flexible engagement models adapt to your needs and budget. I&apos;m especially passionate about helping startups launch their first product.",
+      "I work with everyone - from early-stage startups building their MVP to established enterprises modernizing their systems. As a full-stack engineer, my flexible engagement models adapt to your needs and budget. I&apos;m especially passionate about helping startups launch their first product.",
   },
   {
     id: "q3",
@@ -120,7 +120,7 @@ export const faqs = [
     id: "q8",
     question: "What are your rates?",
     answer:
-      "Every project is unique, so I provide custom quotes based on scope, complexity, and timeline. I offer competitive rates for startups and businesses of all sizes. Contact me for a free estimate — no obligation.",
+      "Every project is unique, so I provide custom quotes based on scope, complexity, and timeline. I offer competitive rates for startups and businesses of all sizes. Contact me for a free estimate - no obligation.",
   },
   {
     id: "q9",

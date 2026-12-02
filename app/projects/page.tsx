@@ -6,9 +6,9 @@ import PortfolioGrid from "@/components/PortfolioGrid";
 import { FadeInUp } from "@/components/ui/MotionWrappers";
 
 export const metadata: Metadata = {
-  title: "Portfolio — Full-Stack & AI Engineer Projects & Case Studies",
+  title: "Portfolio - Full-Stack & AI Engineer Projects & Case Studies",
   description:
-    "Explore the portfolio of Hardik Poudel — a Full-Stack & AI Engineer. Real projects including fintech payment platforms, healthcare telemedicine systems, e-commerce microservices, and EdTech learning management systems built for clients worldwide.",
+    "Explore the portfolio of Hardik Poudel - a Full-Stack & AI Engineer. Real projects including fintech payment platforms, healthcare telemedicine systems, e-commerce microservices, and EdTech learning management systems built for clients worldwide.",
   keywords: [
     "freelance developer portfolio",
     "full-stack developer portfolio US",
@@ -36,28 +36,28 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Portfolio — Full-Stack & AI Engineer Projects | Hardik Poudel",
+    title: "Portfolio - Full-Stack & AI Engineer Projects | Hardik Poudel",
     description:
-      "Explore real projects — fintech platforms, healthcare systems, e-commerce, and EdTech — built by freelance developer Hardik Poudel.",
+      "Explore real projects - fintech platforms, healthcare systems, e-commerce, and EdTech - built by freelance developer Hardik Poudel.",
     url: "https://hardikpoudel.com/projects",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "Hardik Poudel Portfolio — Full-Stack & AI Engineer Projects",
+        alt: "Hardik Poudel Portfolio - Full-Stack & AI Engineer Projects",
         type: "image/png",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Portfolio — Full-Stack & AI Engineer Projects | Hardik Poudel",
+    title: "Portfolio - Full-Stack & AI Engineer Projects | Hardik Poudel",
     description:
-      "Explore real projects — fintech, healthcare, e-commerce, and EdTech — built by freelance developer Hardik Poudel.",
+      "Explore real projects - fintech, healthcare, e-commerce, and EdTech - built by freelance developer Hardik Poudel.",
     images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
     site: "@hardikpoudel",
     creator: "@hardikpoudel",
@@ -68,7 +68,7 @@ export default function PortfolioPage() {
   const portfolioCollectionSchema = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": "Verified Case Studies & Client Software Portfolio — Hardik Poudel",
+    "name": "Verified Case Studies & Client Software Portfolio - Hardik Poudel",
     "description": "Explore custom business software, doctor practice platforms, restaurant ordering systems, sports e-commerce stores, and high-concurrency fintech microservices built by Hardik Poudel.",
     "url": "https://hardikpoudel.com/projects",
     "mainEntity": {
@@ -77,25 +77,25 @@ export default function PortfolioPage() {
         {
           "@type": "ListItem",
           "position": 1,
-          "name": "DIETOMOUMI — Doctor & Dietitian Practice Platform",
+          "name": "DIETOMOUMI - Doctor & Dietitian Practice Platform",
           "url": "https://hardikpoudel.com/projects/dietomoumi-dietation-doctor"
         },
         {
           "@type": "ListItem",
           "position": 2,
-          "name": "Dugguz Delight — Restaurant Online Ordering & Table Reservation System",
+          "name": "Dugguz Delight - Restaurant Online Ordering & Table Reservation System",
           "url": "https://hardikpoudel.com/projects/dugguz-delight-restaurant"
         },
         {
           "@type": "ListItem",
           "position": 3,
-          "name": "Super Gearz — Sports & Retail E-Commerce Platform",
+          "name": "Super Gearz - Sports & Retail E-Commerce Platform",
           "url": "https://hardikpoudel.com/projects/super-gearz-sports-ecommerce"
         },
         {
           "@type": "ListItem",
           "position": 4,
-          "name": "PayBridge Solutions — High-Concurrency FinTech Payment Gateway",
+          "name": "PayBridge Solutions - High-Concurrency FinTech Payment Gateway",
           "url": "https://hardikpoudel.com/projects/fintech-payment-platform"
         }
       ]

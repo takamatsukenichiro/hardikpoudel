@@ -5,9 +5,9 @@ import InquiryPopup from "@/components/ui/InquiryPopup";
 import { FadeInUp, StaggerContainer, StaggerItem } from "@/components/ui/MotionWrappers";
 
 export const metadata: Metadata = {
-  title: "Cross-Platform Mobile App Development — iOS & Android",
+  title: "Cross-Platform Mobile App Development - iOS & Android",
   description:
-    "Mobile app developer Hardik Poudel building cross-platform apps for iOS and Android — one codebase, native performance. Built with React Native and Expo. App Store submission included. Hire a mobile app developer today.",
+    "Mobile app developer Hardik Poudel building cross-platform apps for iOS and Android - one codebase, native performance. Built with React Native and Expo. App Store submission included. Hire a mobile app developer today.",
   alternates: {
     canonical: "https://hardikpoudel.com/services/mobile-apps",
     languages: {
@@ -38,17 +38,17 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Mobile App Development | Hardik Poudel",
-    description: "Mobile app developer building cross-platform apps for iOS and Android — one codebase, native performance.",
+    description: "Mobile app developer building cross-platform apps for iOS and Android - one codebase, native performance.",
     url: "https://hardikpoudel.com/services/mobile-apps",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "Mobile App Development — Hardik Poudel",
+        alt: "Mobile App Development - Hardik Poudel",
         type: "image/png",
       },
     ],
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Mobile App Development | Hardik Poudel",
-    description: "Mobile app developer building cross-platform apps for iOS and Android — one codebase, native performance.",
+    description: "Mobile app developer building cross-platform apps for iOS and Android - one codebase, native performance.",
     images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
     site: "@hardikpoudel",
     creator: "@hardikpoudel",
@@ -127,7 +127,7 @@ export default function MobileAppsServicePage() {
               </span>
             </h1>
             <p className="text-gray-400 text-sm sm:text-base leading-relaxed max-w-xl mb-8">
-              One codebase, native performance on iOS and Android. From consumer apps to business tools — I handle design, development, testing, and app store submission.
+              One codebase, native performance on iOS and Android. From consumer apps to business tools - I handle design, development, testing, and app store submission.
             </p>
             <InquiryPopup trigger={<button className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full font-bold text-[#0a0a0a] text-sm transition-all duration-200 hover:scale-105 active:scale-95" style={{ background: "#aaed2e" }}>Start Your Mobile Project</button>} />
           </FadeInUp>
@@ -207,7 +207,7 @@ export default function MobileAppsServicePage() {
                 Step 3
               </span>
               <h2 className="font-black uppercase text-[#0a0a0a] text-3xl sm:text-4xl mb-4">DEVELOPMENT PROCESS</h2>
-              <p className="text-gray-500 text-sm leading-relaxed max-w-2xl">From design approval to App Store launch — structured, tested, and on schedule.</p>
+              <p className="text-gray-500 text-sm leading-relaxed max-w-2xl">From design approval to App Store launch - structured, tested, and on schedule.</p>
             </FadeInUp>
             <StaggerContainer className="space-y-6">
               {process.map((item, i) => (
@@ -249,7 +249,7 @@ export default function MobileAppsServicePage() {
           <div className="container-xl">
             <FadeInUp>
               <h2 className="font-black uppercase text-white leading-[0.92] mb-6" style={{ fontSize: "clamp(2rem, 5vw, 3rem)" }}>READY TO SHIP YOUR APP?</h2>
-              <p className="text-gray-400 text-sm mb-8 max-w-md mx-auto">From concept to App Store — let&apos;s build something your users will love.</p>
+              <p className="text-gray-400 text-sm mb-8 max-w-md mx-auto">From concept to App Store - let&apos;s build something your users will love.</p>
               <InquiryPopup trigger={<button className="inline-flex items-center gap-2.5 px-8 py-4 rounded-full font-bold text-sm text-[#0a0a0a] transition-all duration-200 hover:scale-105 active:scale-95" style={{ background: "#aaed2e" }}>Get in Touch</button>} />
             </FadeInUp>
           </div>

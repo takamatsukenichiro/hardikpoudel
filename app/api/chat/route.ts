@@ -391,9 +391,9 @@ return `Hardik offers flexible engagement options based on your project's scope 
     lastMsg.includes("mediconnect")
   ) {
       return `Here are some real-world platforms engineered by Hardik:
-      - EDEN — Multi-modal generative AI platform for autonomous agents and image, video, and audio workflows
+      - EDEN - Multi-modal generative AI platform for autonomous agents and image, video, and audio workflows
       - Enterprise integration platform connecting Litify/Salesforce and Filevine with Zendesk
-      - Keepcoming — Multi-tenant loyalty platform with live Apple Wallet and Google Wallet cards
+      - Keepcoming - Multi-tenant loyalty platform with live Apple Wallet and Google Wallet cards
       Hardik has also engineered enterprise systems involving Salesforce, HubSpot, QuickBooks, Zendesk, Filevine, APIs, automation, and cloud infrastructure.
       [View Portfolio & Work](/projects)`;
   }

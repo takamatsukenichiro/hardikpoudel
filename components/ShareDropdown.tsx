@@ -14,7 +14,7 @@ export default function ShareDropdown() {
   const containerRef = useRef<HTMLDivElement>(null);
   const mobileModalRef = useRef<HTMLDivElement>(null);
 
-  const shareTitle = "Hardik Poudel — Senior Full-Stack & AI Engineer & SaaS Architect";
+  const shareTitle = "Hardik Poudel - Senior Full-Stack & AI Engineer & SaaS Architect";
   const shareText = "Explore high-concurrency web apps, mobile apps, SaaS platforms, and cloud DevOps solutions by Hardik Poudel.";
   const shareUrl = "https://hardikpoudel.com";
 

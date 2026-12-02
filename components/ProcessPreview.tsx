@@ -25,7 +25,7 @@ const steps = [
   {
     num: "04",
     title: "Deploy",
-    desc: "Ship with CI/CD, cloud setup, domain, SSL — zero downtime guaranteed.",
+    desc: "Ship with CI/CD, cloud setup, domain, SSL - zero downtime guaranteed.",
     items: ["Docker setup", "CI/CD pipeline", "Cloud infra"],
   },
   {
@@ -61,7 +61,7 @@ function StepCard({ step, index }: { step: typeof steps[0]; index: number }) {
         <h3 className="font-black text-sm text-[#0a0a0a] uppercase mb-1 relative z-10">{step.title}</h3>
         <p className="text-xs text-gray-500 leading-relaxed relative z-10 line-clamp-2 sm:line-clamp-none">{step.desc}</p>
 
-        {/* Items — always visible on mobile (no hover), reveal on desktop hover */}
+        {/* Items - always visible on mobile (no hover), reveal on desktop hover */}
         <div className="mt-auto hidden sm:grid transition-all duration-500 ease-in-out [grid-template-rows:0fr] group-hover:[grid-template-rows:1fr] opacity-0 group-hover:opacity-100 relative z-10">
           <div className="overflow-hidden">
             <div className="pt-3 mt-3 border-t border-[#e8eaed]">

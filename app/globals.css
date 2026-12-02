@@ -504,7 +504,7 @@ html.website-locked-active body > *:not(#website-lockout-overlay) {
   }
 }
 
-/* ── Popup body lock — prevents layout shift ── */
+/* ── Popup body lock - prevents layout shift ── */
 body.popup-open {
   overflow: hidden !important;
   position: relative !important;

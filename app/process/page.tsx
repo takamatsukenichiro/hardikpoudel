@@ -6,7 +6,7 @@ import InquiryPopup from "@/components/ui/InquiryPopup";
 import { FadeInUp, StaggerContainer, StaggerItem } from "@/components/ui/MotionWrappers";
 
 export const metadata: Metadata = {
-  title: "My Proven 5-Step Development Process — full-stack developer Hardik Poudel",
+  title: "My Proven 5-Step Development Process - full-stack developer Hardik Poudel",
   description:
     "A proven 5-step development process from discovery to deployment. See how Full-Stack & AI Engineer Hardik Poudel delivers projects on time and beyond expectations using agile methodology. Transparent, structured, and efficient.",
   keywords: [
@@ -40,14 +40,14 @@ export const metadata: Metadata = {
       "A proven 5-step process from discovery to deployment. See how I deliver projects on time and beyond expectations.",
     url: "https://hardikpoudel.com/process",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "My Proven 5-Step Development Process — Hardik Poudel",
+        alt: "My Proven 5-Step Development Process - Hardik Poudel",
         type: "image/png",
       },
     ],

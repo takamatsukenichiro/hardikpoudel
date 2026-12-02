@@ -46,14 +46,14 @@ export const metadata: Metadata = {
       "Full-Stack & AI Engineer offering website development, web apps, mobile apps, desktop software, UI/UX design, and domain/SSL protection. End-to-end digital solutions.",
     url: "https://hardikpoudel.com/services",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "Development Services — Hardik Poudel",
+        alt: "Development Services - Hardik Poudel",
         type: "image/png",
       },
     ],

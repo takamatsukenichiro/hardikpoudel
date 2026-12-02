@@ -41,14 +41,14 @@ export const metadata: Metadata = {
       "Learn about Hardik Poudel - a Full-Stack & AI Engineer with 8+ years of experience building enterprise-grade web, mobile, and desktop applications. Available for hire worldwide.",
     url: "https://hardikpoudel.com/about",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "Hardik Poudel — Full-Stack & AI Engineer",
+        alt: "Hardik Poudel - Full-Stack & AI Engineer",
       },
     ],
   },
@@ -67,17 +67,17 @@ const values = [
   {
     icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="w-6 h-6"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg>,
     title: "Security First",
-    description: "Every system I build is hardened from the ground up — authentication, authorization, encryption, and audit logging are non-negotiable.",
+    description: "Every system I build is hardened from the ground up - authentication, authorization, encryption, and audit logging are non-negotiable.",
   },
   {
     icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="w-6 h-6"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" /></svg>,
     title: "Performance Driven",
-    description: "I optimize for speed at every layer — from database queries to API response times to frontend rendering. Milliseconds matter.",
+    description: "I optimize for speed at every layer - from database queries to API response times to frontend rendering. Milliseconds matter.",
   },
   {
     icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="w-6 h-6"><circle cx="12" cy="12" r="10" /><path d="M8 14s1.5 2 4 2 4-2 4-2" /><line x1="9" y1="9" x2="9.01" y2="9" /><line x1="15" y1="9" x2="15.01" y2="9" /></svg>,
     title: "User Centred",
-    description: "Technology serves people. I design interfaces that feel intuitive and natural — because the best software is invisible.",
+    description: "Technology serves people. I design interfaces that feel intuitive and natural - because the best software is invisible.",
   },
   {
     icon: <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="w-6 h-6"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg>,

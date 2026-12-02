@@ -5,9 +5,9 @@ import InquiryPopup from "@/components/ui/InquiryPopup";
 import { FadeInUp, StaggerContainer, StaggerItem } from "@/components/ui/MotionWrappers";
 
 export const metadata: Metadata = {
-  title: "Custom Website Development — Fast, Secure & SEO-Optimized",
+  title: "Custom Website Development - Fast, Secure & SEO-Optimized",
   description:
-    "Professional website development by Hardik Poudel — modern, fast, and SEO-optimized websites built with Next.js, React, and Tailwind CSS. Responsive design, 90+ Lighthouse scores, and conversion-focused. Hire a freelance web developer today.",
+    "Professional website development by Hardik Poudel - modern, fast, and SEO-optimized websites built with Next.js, React, and Tailwind CSS. Responsive design, 90+ Lighthouse scores, and conversion-focused. Hire a freelance web developer today.",
   alternates: {
     canonical: "https://hardikpoudel.com/services/websites",
     languages: {
@@ -40,17 +40,17 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Custom Website Development | Hardik Poudel",
     description:
-      "Professional website development — modern, fast, and SEO-optimized websites that convert visitors into customers. Built with Next.js and React.",
+      "Professional website development - modern, fast, and SEO-optimized websites that convert visitors into customers. Built with Next.js and React.",
     url: "https://hardikpoudel.com/services/websites",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
   },
   twitter: {
     card: "summary_large_image",
     title: "Custom Website Development | Hardik Poudel",
     description:
-      "Professional website development — modern, fast, and SEO-optimized websites that convert visitors into customers.",
+      "Professional website development - modern, fast, and SEO-optimized websites that convert visitors into customers.",
     site: "@hardikpoudel",
     creator: "@hardikpoudel",
   },
@@ -83,7 +83,7 @@ export default function WebsitesServicePage() {
 
   const process = [
     { step: "01", title: "Discovery & Requirements", desc: "We begin with a detailed consultation to understand your business goals, target audience, content strategy, and design preferences. Every requirement is documented before a single line of code is written." },
-    { step: "02", title: "UI/UX Design & Figma Prototype", desc: "I create high-fidelity Figma mockups with interactive prototypes. You review and approve the design — layout, typography, color palette, and micro-interactions — before development starts." },
+    { step: "02", title: "UI/UX Design & Figma Prototype", desc: "I create high-fidelity Figma mockups with interactive prototypes. You review and approve the design - layout, typography, color palette, and micro-interactions - before development starts." },
     { step: "03", title: "Frontend Development", desc: "Using Next.js, React, and Tailwind CSS, I build a blazing-fast, responsive frontend. Every component is pixel-perfect to the approved Figma design with smooth animations and 90+ Lighthouse scores." },
     { step: "04", title: "Backend & CMS Integration", desc: "Content management, contact forms, email notifications, and analytics are integrated. You get a easy-to-update CMS so you can manage content without touching code." },
     { step: "05", title: "Testing, Launch & Support", desc: "Cross-browser testing, performance optimization, SEO audit, and security hardening. After launch, I provide ongoing maintenance and support to keep your site running flawlessly." },
@@ -120,7 +120,7 @@ export default function WebsitesServicePage() {
               </span>
             </h1>
             <p className="text-gray-400 text-sm sm:text-base leading-relaxed max-w-xl mb-8">
-              From landing pages to full business websites — I build fast, secure, and beautifully designed sites that rank on Google and turn visitors into customers.
+              From landing pages to full business websites - I build fast, secure, and beautifully designed sites that rank on Google and turn visitors into customers.
             </p>
             <InquiryPopup trigger={<button className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full font-bold text-[#0a0a0a] text-sm transition-all duration-200 hover:scale-105 active:scale-95" style={{ background: "#aaed2e" }}>Start Your Website Project</button>} />
           </FadeInUp>
@@ -135,16 +135,16 @@ export default function WebsitesServicePage() {
                 Step 1
               </span>
               <h2 className="font-black uppercase text-[#0a0a0a] text-3xl sm:text-4xl mb-4">CLIENT REQUIREMENTS</h2>
-              <p className="text-gray-500 text-sm leading-relaxed max-w-2xl">Before we start, I gather everything needed to build your perfect website — no surprises, no scope creep.</p>
+              <p className="text-gray-500 text-sm leading-relaxed max-w-2xl">Before we start, I gather everything needed to build your perfect website - no surprises, no scope creep.</p>
             </FadeInUp>
             <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {[
                 { title: "Business Goals", desc: "What is the website for? Lead generation, e-commerce, portfolio, blog, or informational?" },
                 { title: "Target Audience", desc: "Who are your visitors? Understanding your audience shapes every design decision." },
-                { title: "Content Strategy", desc: "Pages needed, copy, images, videos — I help plan your content architecture." },
+                { title: "Content Strategy", desc: "Pages needed, copy, images, videos - I help plan your content architecture." },
                 { title: "Design Preferences", desc: "Share参考 designs, color preferences, and brand guidelines you want followed." },
                 { title: "Domain & Hosting", desc: "Already have a domain? I handle DNS setup, hosting, and SSL certificate installation." },
-                { title: "SEO & Analytics", desc: "Target keywords, competitors, and analytics goals — baked in from day one." },
+                { title: "SEO & Analytics", desc: "Target keywords, competitors, and analytics goals - baked in from day one." },
               ].map((item, i) => (
                 <StaggerItem key={i}>
                     <div className="rounded-2xl border-2 border-[#e8eaed] bg-[#f8f9fa] p-5 sm:p-6 h-full">
@@ -171,7 +171,7 @@ export default function WebsitesServicePage() {
                 </span>
                 <h2 className="font-black uppercase text-[#0a0a0a] text-3xl sm:text-4xl mb-6">UI/UX DESIGN & FIGMA PROTOTYPE</h2>
                 <p className="text-gray-500 text-sm leading-relaxed mb-6">
-                  Every project starts with a pixel-perfect Figma design. You get an interactive prototype that looks and feels exactly like the final website — before any code is written.
+                  Every project starts with a pixel-perfect Figma design. You get an interactive prototype that looks and feels exactly like the final website - before any code is written.
                 </p>
                 <div className="space-y-4">
                   {["High-fidelity Figma mockups for every page", "Interactive prototype with click-through navigation", "Responsive designs for desktop, tablet, and mobile", "Design system with consistent typography and colors", "Unlimited revisions until you are 100% satisfied"].map((item, i) => (
@@ -200,7 +200,7 @@ export default function WebsitesServicePage() {
                 Step 3
               </span>
               <h2 className="font-black uppercase text-[#0a0a0a] text-3xl sm:text-4xl mb-4">DEVELOPMENT PROCESS</h2>
-              <p className="text-gray-500 text-sm leading-relaxed max-w-2xl">From confirmed design to deployed website — transparent, structured, and on-schedule.</p>
+              <p className="text-gray-500 text-sm leading-relaxed max-w-2xl">From confirmed design to deployed website - transparent, structured, and on-schedule.</p>
             </FadeInUp>
             <StaggerContainer className="space-y-6">
               {process.map((item, i) => (

@@ -19,10 +19,10 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://hardikpoudel.com"),
   title: {
     default: "Hardik Poudel | Full-Stack & AI Engineer",
-    template: "%s | Hardik Poudel — Full-Stack & AI Engineer",
+    template: "%s | Hardik Poudel - Full-Stack & AI Engineer",
   },
   description:
-    "Hire Hardik Poudel — an expert Full-Stack & AI Engineer & software engineer delivering scalable custom web apps, mobile apps, SaaS products, and DevOps cloud deployments for startups, SMBs, and enterprises worldwide. Based in Texas, US.",
+    "Hire Hardik Poudel - an expert Full-Stack & AI Engineer & software engineer delivering scalable custom web apps, mobile apps, SaaS products, and DevOps cloud deployments for startups, SMBs, and enterprises worldwide. Based in Texas, US.",
   keywords: [
     "Hardik Poudel",
     "Hardik Poudel developer",
@@ -186,9 +186,9 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Hardik Poudel | Full-Stack & AI Engineer",
     description:
-      "Hire Hardik Poudel — a full-stack & AI Engineer delivering end-to-end digital solutions for startups, SMBs, and enterprises. From custom web & mobile apps to DevOps & cloud deployment. Available worldwide.",
+      "Hire Hardik Poudel - a full-stack & AI Engineer delivering end-to-end digital solutions for startups, SMBs, and enterprises. From custom web & mobile apps to DevOps & cloud deployment. Available worldwide.",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     url: "https://hardikpoudel.com",
     locale: "en_IN",
     images: [
@@ -196,7 +196,7 @@ export const metadata: Metadata = {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "Hardik Poudel — Full-Stack & AI Engineer | Web, Mobile & DevOps",
+        alt: "Hardik Poudel - Full-Stack & AI Engineer | Web, Mobile & DevOps",
         type: "image/png",
       },
       {
@@ -212,11 +212,11 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Hardik Poudel | Full-Stack & AI Engineer",
     description:
-      "Hire Hardik Poudel — a full-stack & AI Engineer delivering end-to-end digital solutions for startups, SMBs, and enterprises. Web, mobile, DevOps — all under one roof.",
+      "Hire Hardik Poudel - a full-stack & AI Engineer delivering end-to-end digital solutions for startups, SMBs, and enterprises. Web, mobile, DevOps - all under one roof.",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
-        alt: "Hardik Poudel — Full-Stack & AI Engineer",
+        alt: "Hardik Poudel - Full-Stack & AI Engineer",
         width: 1200,
         height: 630,
       },

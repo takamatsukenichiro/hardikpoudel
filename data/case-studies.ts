@@ -7,8 +7,8 @@ export const caseStudies: CaseStudy[] = [
     title: "EDEN - Autonomous Creative AI Studio",
     client: "genekogan.com",
     industry: "AI / Technology",
-    challenge:"The generative AI space is dominated by single-shot prompt-and-response tools: type a prompt, get an image, close the tab. Eden set out to build something more ambitious: a platform where creators could build persistent, autonomous AI agents with their own personalities, their own custom-trained visual models, and the ability to collaborate with humans and with each other on multi-step creative work. That meant solving problems the space doesn't have textbook answers for yet — training custom visual models on user-provided samples at reasonable cost, running a workflow ecosystem where community-contributed ComfyUI pipelines could be called autonomously by agents and earn their creators revenue, giving agents context, tools, and identity that persist across sessions, and building all of it on an open-source foundation so the platform stays extensible.",
-    solution:"I built the core experience at app.eden.art: a Next.js frontend and Fastify (Node.js) backend where creators build agents, train custom visual models, and generate multi-modal work. Behind it, a FastAPI (Python) orchestration service handles model calls, tool use, and agent execution — turning 'run this agent' into a chain of ComfyUI workflow calls that returns a finished output. A custom Flux LoRA training pipeline deployed on GCP lets users train visual models on their own sample images, so agent output reflects the creator's own style rather than a generic default. Community-contributed ComfyUI workflows become tools any agent can call, with contributors earning revenue when their workflows are used. On top of this, autonomous agents like Eve, Eden's flagship agent, can hold conversations and produce multi-step creative work — art, video, and stories — without a prompt at every step.",
+    challenge:"The generative AI space is dominated by single-shot prompt-and-response tools: type a prompt, get an image, close the tab. Eden set out to build something more ambitious: a platform where creators could build persistent, autonomous AI agents with their own personalities, their own custom-trained visual models, and the ability to collaborate with humans and with each other on multi-step creative work. That meant solving problems the space doesn't have textbook answers for yet - training custom visual models on user-provided samples at reasonable cost, running a workflow ecosystem where community-contributed ComfyUI pipelines could be called autonomously by agents and earn their creators revenue, giving agents context, tools, and identity that persist across sessions, and building all of it on an open-source foundation so the platform stays extensible.",
+    solution:"I built the core experience at app.eden.art: a Next.js frontend and Fastify (Node.js) backend where creators build agents, train custom visual models, and generate multi-modal work. Behind it, a FastAPI (Python) orchestration service handles model calls, tool use, and agent execution - turning 'run this agent' into a chain of ComfyUI workflow calls that returns a finished output. A custom Flux LoRA training pipeline deployed on GCP lets users train visual models on their own sample images, so agent output reflects the creator's own style rather than a generic default. Community-contributed ComfyUI workflows become tools any agent can call, with contributors earning revenue when their workflows are used. On top of this, autonomous agents like Eve, Eden's flagship agent, can hold conversations and produce multi-step creative work - art, video, and stories - without a prompt at every step.",
     keyFeatures: [
       "Persistent, autonomous AI agents with their own identity and tools",
       "Custom Flux LoRA visual model training pipeline on GCP",
@@ -98,11 +98,11 @@ export const caseStudies: CaseStudy[] = [
     title: "KeepComing - Digital Loyalty Platform for Independent Shops",
     client: "keepcoming.app",
     industry: "Retail",
-    challenge:"Small independent businesses — cafes, restaurants, salons, barbers, retail shops — run on regulars. The paper punch card is the oldest, most reliable retention tool in that world, and also the most fragile: cards get lost, forgotten, or thrown in a drawer. Every existing digital alternative asked customers to download yet another app, which is exactly the friction that kills adoption at the counter. KeepComing set out to build something a customer could opt into in under fifteen seconds, with no download, no account setup, and no card to lose, using infrastructure they already carry: Apple Wallet and Google Wallet. It also targeted a segment most SaaS loyalty tools ignore, independent shops, because average revenue per customer is too small for enterprise sales motions.",
-    solution:"I built a multi-tenant SaaS platform on a Next.js frontend and NestJS backend, with PostgreSQL for data, Redis and BullMQ for background jobs, and real integrations with Apple PassKit and the Google Wallet API — the two hardest technical pieces, and the ones most SMB loyalty tools skip. A shop signs up in minutes, sets a reward, and gets a QR code; customers scan it, add the card to Apple Wallet or Google Wallet in one tap, and every visit pushes a real-time update to the card already on their phone. On top of that core loop: multi-channel delivery via QR, link, WhatsApp (WhatsApp Business API), and email; birthday and reward automations that fire on their own once a shop sets the rules; staff scan pages that work from any phone camera with no extra hardware; an owner-facing analytics view for visits, top customers, and redemption patterns; and a native mobile app so shop owners can manage their program on the go. The platform was also built as an ecosystem from day one — a public, versioned developer API and documentation, plus a partners program for agencies, resellers, and technology partners — treating our own frontend as just one client among many.",
+    challenge:"Small independent businesses - cafes, restaurants, salons, barbers, retail shops - run on regulars. The paper punch card is the oldest, most reliable retention tool in that world, and also the most fragile: cards get lost, forgotten, or thrown in a drawer. Every existing digital alternative asked customers to download yet another app, which is exactly the friction that kills adoption at the counter. KeepComing set out to build something a customer could opt into in under fifteen seconds, with no download, no account setup, and no card to lose, using infrastructure they already carry: Apple Wallet and Google Wallet. It also targeted a segment most SaaS loyalty tools ignore, independent shops, because average revenue per customer is too small for enterprise sales motions.",
+    solution:"I built a multi-tenant SaaS platform on a Next.js frontend and NestJS backend, with PostgreSQL for data, Redis and BullMQ for background jobs, and real integrations with Apple PassKit and the Google Wallet API - the two hardest technical pieces, and the ones most SMB loyalty tools skip. A shop signs up in minutes, sets a reward, and gets a QR code; customers scan it, add the card to Apple Wallet or Google Wallet in one tap, and every visit pushes a real-time update to the card already on their phone. On top of that core loop: multi-channel delivery via QR, link, WhatsApp (WhatsApp Business API), and email; birthday and reward automations that fire on their own once a shop sets the rules; staff scan pages that work from any phone camera with no extra hardware; an owner-facing analytics view for visits, top customers, and redemption patterns; and a native mobile app so shop owners can manage their program on the go. The platform was also built as an ecosystem from day one - a public, versioned developer API and documentation, plus a partners program for agencies, resellers, and technology partners - treating our own frontend as just one client among many.",
     keyFeatures: [
       "Real Apple Wallet & Google Wallet integration with real-time card updates",
-      "Zero-download onboarding — customers join in under 15 seconds via QR scan",
+      "Zero-download onboarding - customers join in under 15 seconds via QR scan",
       "Multi-tenant architecture with fully isolated customer, staff & analytics data",
       "Birthday & reward automations, staff scan pages, and owner analytics dashboard",
       "Multi-channel delivery: QR, link, WhatsApp, and email",
@@ -139,7 +139,7 @@ export const caseStudies: CaseStudy[] = [
   {
     id: "cs-veenox",
     slug: "veenox",
-    title: "VeenoX — DeFi Trading & Learning Platform",
+    title: "VeenoX - DeFi Trading & Learning Platform",
     client: "VeenoX",
     industry: "Finance",
   
@@ -475,13 +475,13 @@ export const caseStudies: CaseStudy[] = [
   // {
   //   id: "cs-dietomoumi",
   //   slug: "dietomoumi-dietation-doctor",
-  //   title: "DIETOMOUMI — Dietation Doctor Platform",
+  //   title: "DIETOMOUMI - Dietation Doctor Platform",
   //   client: "Dietomoumi.in",
   //   industry: "Healthcare",
   //   challenge:
-  //     "A professional dietitian needed a complete digital presence — a patient-facing web application with BMI calculation, appointment booking, two-way email notifications, and an SEO-optimised portfolio to attract new clients through organic search and digital marketing.",
+  //     "A professional dietitian needed a complete digital presence - a patient-facing web application with BMI calculation, appointment booking, two-way email notifications, and an SEO-optimised portfolio to attract new clients through organic search and digital marketing.",
   //   solution:
-  //     "I built a full-stack React.js application with a Node.js backend. The platform includes a smart BMI calculator with health recommendations, a seamless appointment booking system with calendar integration, and automated email notifications for both the doctor and patients on booking, rescheduling, and reminders. The SEO-optimised architecture includes meta tags, sitemaps, structured data, and performance tuning for top Google rankings. Digital marketing hooks — social sharing, lead capture forms, and analytics — were integrated from day one.",
+  //     "I built a full-stack React.js application with a Node.js backend. The platform includes a smart BMI calculator with health recommendations, a seamless appointment booking system with calendar integration, and automated email notifications for both the doctor and patients on booking, rescheduling, and reminders. The SEO-optimised architecture includes meta tags, sitemaps, structured data, and performance tuning for top Google rankings. Digital marketing hooks - social sharing, lead capture forms, and analytics - were integrated from day one.",
   //   keyFeatures: [
   //     "Smart BMI calculator with personalized health recommendations",
   //     "Online appointment booking with calendar integration",
@@ -513,11 +513,11 @@ export const caseStudies: CaseStudy[] = [
   // {
   //   id: "cs-dugguz",
   //   slug: "dugguz-delight-restaurant",
-  //   title: "Dugguz Delight — Multicuisine Restaurant Platform",
+  //   title: "Dugguz Delight - Multicuisine Restaurant Platform",
   //   client: "Dugguz Delight",
   //   industry: "Retail",
   //   challenge:
-  //     "A multicuisine restaurant needed a complete digital transformation — a customer-facing website with online ordering, table reservations, and reviews, plus an admin panel to manage menu items, track orders, and handle revenue reporting.",
+  //     "A multicuisine restaurant needed a complete digital transformation - a customer-facing website with online ordering, table reservations, and reviews, plus an admin panel to manage menu items, track orders, and handle revenue reporting.",
   //   solution:
   //     "I built a full-stack restaurant management system using Next.js for the frontend and Spring Boot for the backend. Customers can browse the menu, place orders, leave reviews, and book tables online. The admin dashboard allows restaurant staff to add/edit menu items, manage incoming orders in real-time, track revenue, and respond to customer reviews. The secure backend handles JWT authentication, role-based access (admin vs. customer), and payment integration.",
   //   keyFeatures: [
@@ -551,11 +551,11 @@ export const caseStudies: CaseStudy[] = [
   // {
   //   id: "cs-supergearz",
   //   slug: "super-gearz-sports-ecommerce",
-  //   title: "Super Gearz — Online Sports E-Commerce Platform",
+  //   title: "Super Gearz - Online Sports E-Commerce Platform",
   //   client: "Super Gearz",
   //   industry: "Retail",
   //   challenge:
-  //     "Super Gearz needed a full-fledged online sports e-commerce platform with secure payment processing through Razorpay, user authentication, shopping cart, order tracking, and an admin dashboard to manage products, inventory, and orders — all with a fast, modern shopping experience.",
+  //     "Super Gearz needed a full-fledged online sports e-commerce platform with secure payment processing through Razorpay, user authentication, shopping cart, order tracking, and an admin dashboard to manage products, inventory, and orders - all with a fast, modern shopping experience.",
   //   solution:
   //     "I built the platform using Next.js for the frontend and Firebase for the backend. Features include a browsable product catalog with categories and search, a seamless shopping cart with real-time inventory sync, and Razorpay payment gateway integration with secure checkout. The admin dashboard lets staff manage products, track orders, and view sales analytics. Firebase Authentication and Firestore provide secure user management and real-time data sync.",
   //   keyFeatures: [
@@ -595,7 +595,7 @@ export const caseStudies: CaseStudy[] = [
   //   client: "PayBridge Solutions",
   //   industry: "Finance",
   //   challenge:
-  //     "PayBridge needed a high-throughput payment processing system capable of handling 10,000+ concurrent transactions with 99.99% uptime, PCI-DSS compliance, and real-time fraud detection — all within a 4-month deadline.",
+  //     "PayBridge needed a high-throughput payment processing system capable of handling 10,000+ concurrent transactions with 99.99% uptime, PCI-DSS compliance, and real-time fraud detection - all within a 4-month deadline.",
   //   solution:
   //     "I designed a microservices architecture using Spring Boot with event-driven communication through Apache Kafka. The system featured JWT-based authentication, PostgreSQL for transaction logging, Redis for session caching, and Docker/Kubernetes for orchestration. A custom fraud detection module processed transactions in real-time using rule-based engines.",
   //   keyFeatures: [
@@ -634,7 +634,7 @@ export const caseStudies: CaseStudy[] = [
   //   client: "MediConnect India",
   //   industry: "Healthcare",
   //   challenge:
-  //     "MediConnect wanted to build a HIPAA-compliant telemedicine platform supporting video consultations, prescription management, appointment scheduling, and electronic health records — accessible on web and mobile.",
+  //     "MediConnect wanted to build a HIPAA-compliant telemedicine platform supporting video consultations, prescription management, appointment scheduling, and electronic health records - accessible on web and mobile.",
   //   solution:
   //     "I built a cross-platform solution using Next.js for the web portal and React Native for mobile apps. The backend ran on Spring Boot with PostgreSQL for health records, Redis for real-time appointment status, and WebRTC for video consultations. End-to-end encryption ensured patient data privacy.",
   //   keyFeatures: [
@@ -712,7 +712,7 @@ export const caseStudies: CaseStudy[] = [
   //   client: "LearnSphere",
   //   industry: "Education",
   //   challenge:
-  //     "LearnSphere needed a complete learning management system with live class integration, progress tracking, assignment submission, certificate generation, and a dashboard for instructors — all while supporting 10,000 concurrent learners.",
+  //     "LearnSphere needed a complete learning management system with live class integration, progress tracking, assignment submission, certificate generation, and a dashboard for instructors - all while supporting 10,000 concurrent learners.",
   //   solution:
   //     "I built a full-stack LMS using Next.js with TypeScript for the frontend and Spring Boot for the backend. The platform featured real-time live classes via WebRTC, PostgreSQL for course data, MongoDB for activity logs, Redis for caching, and a custom certificate generation engine. Docker containerization ensured consistent deployments.",
   //   keyFeatures: [

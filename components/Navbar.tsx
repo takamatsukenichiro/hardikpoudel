@@ -84,7 +84,7 @@ export default function Navbar() {
 
   return (
     <>
-      {/* ═══ TOP NAVBAR — Desktop ═══ */}
+      {/* ═══ TOP NAVBAR - Desktop ═══ */}
       <nav
         className={`fixed top-0 left-0 right-0 z-50 w-full transition-all duration-500 hidden md:block ${
           scrolled
@@ -94,10 +94,10 @@ export default function Navbar() {
       >
         <div className="container-xl flex items-center justify-between">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-3 group flex-shrink-0" aria-label="Hardik Poudel — Home">
+          <Link href="/" className="flex items-center gap-3 group flex-shrink-0" aria-label="Hardik Poudel - Home">
             <img
               src="/sm-logo.svg"
-              alt="Hardik Poudel — BF Logo"
+              alt="Hardik Poudel - BF Logo"
               width={40}
               height={40}
               className="w-10 h-10 object-contain transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6"
@@ -168,7 +168,7 @@ export default function Navbar() {
         </div>
       </nav>
 
-      {/* ═══ TOP NAVBAR — Mobile (logo & CTAs) ═══ */}
+      {/* ═══ TOP NAVBAR - Mobile (logo & CTAs) ═══ */}
       <nav
         className={`fixed top-0 left-0 right-0 z-50 w-full md:hidden transition-all duration-300 ${scrolled
             ? "bg-[#0a0a0a]/95 backdrop-blur-md shadow-lg shadow-black/30"
@@ -176,10 +176,10 @@ export default function Navbar() {
           }`}
       >
         <div className="container-xl py-4 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2.5 group flex-shrink-0" aria-label="Hardik Poudel — Home">
+          <Link href="/" className="flex items-center gap-2.5 group flex-shrink-0" aria-label="Hardik Poudel - Home">
             <img
               src="/sm-logo.svg"
-              alt="Hardik Poudel — SM Logo"
+              alt="Hardik Poudel - SM Logo"
               width={32}
               height={32}
               className="w-8 h-8 object-contain transition-transform duration-300 group-hover:rotate-6"
@@ -206,7 +206,7 @@ export default function Navbar() {
         </div>
       </nav>
 
-      {/* ═══ BOTTOM NAV BAR — Mobile ═══ */}
+      {/* ═══ BOTTOM NAV BAR - Mobile ═══ */}
       <div
         className="md:hidden fixed bottom-0 left-0 right-0 z-50"
         style={{

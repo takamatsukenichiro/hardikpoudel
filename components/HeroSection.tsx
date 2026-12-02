@@ -33,7 +33,7 @@ export default function HeroSection() {
   return (
     <>
       {/* ══════════════════════════════════════
-          BLACK HERO — Video pinned on desktop, centered & aligned on mobile
+          BLACK HERO - Video pinned on desktop, centered & aligned on mobile
       ══════════════════════════════════════ */}
       <section
         id="home"
@@ -51,7 +51,7 @@ export default function HeroSection() {
 
         <div className="relative h-full flex flex-col lg:flex-row flex-1">
           <div className="container-xl flex flex-col lg:flex-row items-center w-full flex-1 gap-6 lg:gap-12">
-            {/* LEFT — text (Centered on mobile, left on desktop) */}
+            {/* LEFT - text (Centered on mobile, left on desktop) */}
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
@@ -61,7 +61,7 @@ export default function HeroSection() {
               {/* Status badge */}
               <div className="inline-flex self-center lg:self-start items-center gap-2 px-3 py-1.5 rounded-full border border-white/20 text-xs text-gray-300 mb-4 sm:mb-6 font-medium bg-white/[0.04] backdrop-blur-sm max-w-full truncate">
                 <span className="w-2 h-2 rounded-full bg-[#aaed2e] animate-pulse flex-shrink-0" />
-                <span className="truncate">Hardik Poudel — Full-Stack Developer</span>
+                <span className="truncate">Hardik Poudel - Full-Stack Developer</span>
               </div>
 
               {/* Headline (Centered on mobile) */}
@@ -103,7 +103,7 @@ export default function HeroSection() {
                 </p>
               </div>
 
-              {/* CTA Buttons — Both side-by-side in the SAME line on Mobile */}
+              {/* CTA Buttons - Both side-by-side in the SAME line on Mobile */}
               <div className="flex flex-row items-center justify-center lg:justify-start gap-2.5 sm:gap-4 w-full flex-nowrap">
                 <InquiryPopup
                   trigger={
@@ -149,7 +149,7 @@ export default function HeroSection() {
               </div>
             </motion.div>
 
-            {/* RIGHT — Desktop Video player card */}
+            {/* RIGHT - Desktop Video player card */}
             <motion.div
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -202,7 +202,7 @@ export default function HeroSection() {
         </div>
 
         {/* ══════════════════════════════════════
-            MOBILE VIDEO DISPLAY — Elevated, God-tier Height & Polish
+            MOBILE VIDEO DISPLAY - Elevated, God-tier Height & Polish
         ══════════════════════════════════════ */}
         <div
           id="hero-mobile-video"
@@ -262,7 +262,7 @@ export default function HeroSection() {
       </section>
 
       {/* ══════════════════════════════════════
-          WHITE AREA — Follow Me
+          WHITE AREA - Follow Me
       ══════════════════════════════════════ */}
       <section className="bg-white w-full py-4 sm:py-6 border-b border-gray-100/80">
         <div className="container-xl">

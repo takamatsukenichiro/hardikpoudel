@@ -91,7 +91,7 @@ export async function POST(request: NextRequest) {
           <div class="container">
             <div class="header">
               <h1>Welcome to the Engineering Digest ⚡</h1>
-              <p>Hardik Poudel — Full-Stack Developer</p>
+              <p>Hardik Poudel - Full-Stack Developer</p>
             </div>
             <div class="body">
               <div class="badge">✓ Subscription Confirmed</div>

@@ -6,7 +6,7 @@ import { useRef, useCallback, useState, useEffect } from "react";
 import { FadeInUp, StaggerContainer, StaggerItem } from "@/components/ui/MotionWrappers";
 
 /* ═════════════════════════════════════════════════════════════════════
-   MOBILE SCRATCH CARD COMPONENT — Permanent Reveal, No Scroll Flash
+   MOBILE SCRATCH CARD COMPONENT - Permanent Reveal, No Scroll Flash
 ═════════════════════════════════════════════════════════════════════ */
 function MobileScratchCard() {
   const canvasRef = useRef<HTMLCanvasElement | null>(null);
@@ -21,7 +21,7 @@ function MobileScratchCard() {
   const [hasStartedScratching, setHasStartedScratching] = useState<boolean>(false);
   const [isLoaded, setIsLoaded] = useState<boolean>(false);
 
-  // Initialize canvas only once or on explicit reset — NEVER resets automatically on scroll or resize
+  // Initialize canvas only once or on explicit reset - NEVER resets automatically on scroll or resize
   const initCanvas = useCallback((force = false) => {
     if ((isRevealedRef.current || isInitializedRef.current) && !force) return;
 
@@ -213,7 +213,7 @@ function MobileScratchCard() {
           aspectRatio: "3 / 4",
         }}
       >
-        {/* UNDERNEATH LAYER — Revealed Background Artwork */}
+        {/* UNDERNEATH LAYER - Revealed Background Artwork */}
         <div className="absolute inset-0 z-0">
           <Image
             src="/hardik/bgimghero.jpg"
@@ -226,7 +226,7 @@ function MobileScratchCard() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-black/30 pointer-events-none" />
         </div>
 
-        {/* TOP LAYER — Interactive Scratch Off Canvas */}
+        {/* TOP LAYER - Interactive Scratch Off Canvas */}
         <canvas
           ref={canvasRef}
           onPointerDown={handlePointerDown}
@@ -241,7 +241,7 @@ function MobileScratchCard() {
           }}
         />
 
-        {/* TOP-LEFT — Animated Scratch Prompt Badge */}
+        {/* TOP-LEFT - Animated Scratch Prompt Badge */}
         {!hasStartedScratching && !isFullyRevealed && isLoaded && (
           <div className="absolute top-3 left-3 z-20 flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-black/85 backdrop-blur-md border border-[#aaed2e]/60 pointer-events-none shadow-md animate-bounce">
             <svg
@@ -264,7 +264,7 @@ function MobileScratchCard() {
           </div>
         )}
 
-        {/* TOP-LEFT — Real-Time Scratch Progress Bar */}
+        {/* TOP-LEFT - Real-Time Scratch Progress Bar */}
         {(hasStartedScratching || isFullyRevealed) && (
           <div className="absolute top-3 left-3 z-20 flex items-center gap-2 px-3 py-1 rounded-full bg-black/85 backdrop-blur-md border border-white/20 shadow-md">
             <div className="w-10 h-1.5 rounded-full bg-white/20 overflow-hidden">
@@ -279,7 +279,7 @@ function MobileScratchCard() {
           </div>
         )}
 
-        {/* TOP-RIGHT — Quick Controls */}
+        {/* TOP-RIGHT - Quick Controls */}
         <div className="absolute top-3 right-3 z-20 flex items-center gap-1.5">
           {hasStartedScratching && (
             <button
@@ -304,7 +304,7 @@ function MobileScratchCard() {
           )}
         </div>
 
-        {/* BOTTOM — Floating Name Badge */}
+        {/* BOTTOM - Floating Name Badge */}
         <div className="absolute bottom-4 left-4 right-4 z-20 pointer-events-none">
           <div className="bg-[#0a0a0a]/90 backdrop-blur-md rounded-xl px-3.5 py-2.5 flex items-center gap-2.5 border border-white/10 shadow-xl">
             <div
@@ -372,9 +372,9 @@ export default function AboutSection() {
       <div className="container-xl">
         <div className="flex flex-col lg:flex-row items-center gap-8 lg:gap-12">
 
-          {/* LEFT COLUMN — Interactive Spotlight Hover Card on Desktop, Scratch Card on Mobile */}
+          {/* LEFT COLUMN - Interactive Spotlight Hover Card on Desktop, Scratch Card on Mobile */}
           <FadeInUp className="w-full lg:w-1/2 flex justify-center flex-shrink-0">
-            {/* Desktop Card — Spotlight Hover Reveal */}
+            {/* Desktop Card - Spotlight Hover Reveal */}
             <div className="hidden sm:block w-full max-w-[480px]">
               <div
                 ref={cardRef}
@@ -390,11 +390,11 @@ export default function AboutSection() {
                 <div className="absolute top-4 right-4 w-12 h-12 rounded-full border-2 border-white/20 opacity-60 z-10" />
                 <div className="absolute top-8 right-8 w-4 h-4 rounded-full bg-[#aaed2e]/30 z-10" />
 
-                {/* Layer 1 — Base profile photo */}
+                {/* Layer 1 - Base profile photo */}
                 <div className="absolute inset-0">
                   <Image
                     src="/hardik/hardik_pf.jpg"
-                    alt="Hardik Poudel — Full-Stack Software Engineer"
+                    alt="Hardik Poudel - Full-Stack Software Engineer"
                     fill
                     className="object-cover object-top"
                     priority
@@ -402,7 +402,7 @@ export default function AboutSection() {
                   />
                 </div>
 
-                {/* Layer 2 — Reveal image (clipped to cursor spotlight circle) */}
+                {/* Layer 2 - Reveal image (clipped to cursor spotlight circle) */}
                 <div
                   ref={overlayRef}
                   className="absolute inset-0 pointer-events-none"
@@ -463,11 +463,11 @@ export default function AboutSection() {
               </div>
             </div>
 
-            {/* Mobile Card — Full-Height Proper Scratch Card */}
+            {/* Mobile Card - Full-Height Proper Scratch Card */}
             <MobileScratchCard />
           </FadeInUp>
 
-          {/* RIGHT COLUMN — Bio statement & details */}
+          {/* RIGHT COLUMN - Bio statement & details */}
           <div className="w-full lg:w-1/2 flex flex-col justify-center text-left">
             <FadeInUp>
               <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-[#0a0a0a]/15 bg-gray-50 text-xs font-bold text-[#0a0a0a] mb-5 uppercase tracking-wider">

@@ -49,7 +49,7 @@ export default function WelcomeScreen() {
     setDismissed(true);
   }, []);
 
-  // Reduced motion — skip after brief delay
+  // Reduced motion - skip after brief delay
   const prefersReduced = useReducedMotion();
   useEffect(() => {
     if (!isVisible || !prefersReduced) return;
@@ -94,7 +94,7 @@ export default function WelcomeScreen() {
     };
   }, [isVisible, prefersReduced, finish]);
 
-  // Not on home page or animation finished / already seen — render nothing
+  // Not on home page or animation finished / already seen - render nothing
   if (!isVisible) return null;
 
   const item = LANGUAGES[index];

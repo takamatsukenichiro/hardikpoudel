@@ -14,7 +14,7 @@ export default function StructuredData() {
     "contentUrl": logoUrl,
     "width": 1000,
     "height": 1000,
-    "caption": "Hardik Poudel — Full-Stack & AI Engineer Logo & Profile",
+    "caption": "Hardik Poudel - Full-Stack & AI Engineer Logo & Profile",
     "inLanguage": "en-IN"
   };
 
@@ -43,7 +43,7 @@ export default function StructuredData() {
       "latitude": "22.5726",
       "longitude": "88.3639"
     },
-    "description": "Full-Stack & AI Engineer Hardik Poudel delivering end-to-end digital solutions for startups, SMBs, and enterprises worldwide. From web & mobile apps to DevOps & cloud deployment — hire me for complete software development.",
+    "description": "Full-Stack & AI Engineer Hardik Poudel delivering end-to-end digital solutions for startups, SMBs, and enterprises worldwide. From web & mobile apps to DevOps & cloud deployment - hire me for complete software development.",
     "disambiguatingDescription": "Full-Stack & AI Engineer based in Texas, US specializing in React, Next.js, Spring Boot, Node.js, and cloud-native architecture.",
     "sameAs": [
       "https://github.com/ninjadevhub",
@@ -274,7 +274,7 @@ export default function StructuredData() {
       "name": "Hardik Poudel",
       "alternateName": ["Hardik", "Hardik Developer"],
       "image": profileImageUrl,
-      "description": "Full-Stack & AI Engineer Hardik Poudel delivering end-to-end digital solutions for startups, SMBs, and enterprises worldwide. Available for hire — web, mobile, desktop, DevOps, and UI/UX.",
+      "description": "Full-Stack & AI Engineer Hardik Poudel delivering end-to-end digital solutions for startups, SMBs, and enterprises worldwide. Available for hire - web, mobile, desktop, DevOps, and UI/UX.",
       "knowsAbout": [
         "Full-Stack Development",
         "Web Application Development",
@@ -360,12 +360,12 @@ export default function StructuredData() {
     "@context": "https://schema.org",
     "@type": "Organization",
     "@id": `${websiteUrl}/#organization`,
-    "name": "Hardik Poudel — Development Services",
+    "name": "Hardik Poudel - Development Services",
     "alternateName": ["Hardik Developer", "Hardik Poudel Portfolio"],
     "url": websiteUrl,
     "logo": logoImageObject,
     "image": logoImageObject,
-    "description": "Full-stack development services by Hardik Poudel — web, mobile, desktop, DevOps, and UI/UX.",
+    "description": "Full-stack development services by Hardik Poudel - web, mobile, desktop, DevOps, and UI/UX.",
     "founder": {
       "@type": "Person",
       "name": "Hardik Poudel"
@@ -381,13 +381,13 @@ export default function StructuredData() {
     "@type": "WebSite",
     "@id": `${websiteUrl}/#website`,
     "url": websiteUrl,
-    "name": "Hardik Poudel — Full-Stack & AI Engineer",
+    "name": "Hardik Poudel - Full-Stack & AI Engineer",
     "alternateName": "Hardik Developer Portfolio",
     "description": "Full-Stack & AI Engineer Hardik Poudel delivering end-to-end digital solutions for startups, SMBs, and enterprises worldwide.",
     "inLanguage": "en-IN",
     "publisher": {
       "@type": "Organization",
-      "name": "Hardik Poudel — Full-Stack & AI Engineer",
+      "name": "Hardik Poudel - Full-Stack & AI Engineer",
       "url": websiteUrl,
       "logo": logoImageObject
     },
@@ -435,7 +435,7 @@ export default function StructuredData() {
   const localBusinessSchema = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "Hardik Poudel — Full-Stack & AI Engineer",
+    "name": "Hardik Poudel - Full-Stack & AI Engineer",
     "image": profileImageUrl,
     "logo": logoImageObject,
     "url": websiteUrl,

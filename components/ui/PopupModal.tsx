@@ -78,7 +78,7 @@ export default function PopupModal({ isOpen, onClose, children, title }: PopupMo
         }}
       />
 
-      {/* Modal Container — Mobile Responsive & Desktop Pristine */}
+      {/* Modal Container - Mobile Responsive & Desktop Pristine */}
       <div
         className="popup-content relative z-10 w-full max-w-[840px] max-h-[94vh] sm:max-h-[92vh] bg-[#0d0d0f] rounded-2xl sm:rounded-3xl border border-white/15 shadow-[0_30px_100px_-10px_rgba(0,0,0,0.95),0_0_40px_rgba(170,237,46,0.08)] flex flex-col overflow-hidden transition-all duration-250 ease-out"
         style={{

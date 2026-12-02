@@ -44,11 +44,11 @@ export default function Footer() {
             <Link
               href="/"
               className="inline-flex items-center gap-2 text-decoration-none group"
-              aria-label="Hardik Poudel — Home"
+              aria-label="Hardik Poudel - Home"
             >
               <img
                 src="/sm-logo.svg"
-                alt="Hardik Poudel — Logo"
+                alt="Hardik Poudel - Logo"
                 width={32}
                 height={32}
                 className="w-8 h-8 object-contain transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6"
@@ -138,16 +138,16 @@ export default function Footer() {
         {/* ================= DESKTOP LAYOUT ================= */}
         <div className="hidden md:grid md:grid-cols-[1.5fr_0.8fr_1.2fr] gap-8 lg:gap-16 xl:gap-24">
 
-          {/* Column 1 — Brand */}
+          {/* Column 1 - Brand */}
           <div className="flex flex-col items-start min-w-0">
             <Link
               href="/"
               className="inline-flex items-center gap-2.5 mb-4 text-decoration-none group"
-              aria-label="Hardik Poudel — Home"
+              aria-label="Hardik Poudel - Home"
             >
               <img
                 src="/sm-logo.svg"
-                alt="Hardik Poudel — Logo"
+                alt="Hardik Poudel - Logo"
                 width={40}
                 height={40}
                 className="w-10 h-10 object-contain transition-transform duration-300 group-hover:scale-110 group-hover:rotate-6"
@@ -172,7 +172,7 @@ export default function Footer() {
             </span>
           </div>
 
-          {/* Column 2 — Navigation */}
+          {/* Column 2 - Navigation */}
           <div className="min-w-0">
             <h4 className="text-xs font-bold text-white uppercase tracking-wider mb-4">
               Navigation
@@ -192,7 +192,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Column 3 — Services */}
+          {/* Column 3 - Services */}
           <div className="min-w-0">
             <h4 className="text-xs font-bold text-white uppercase tracking-wider mb-4">
               Services

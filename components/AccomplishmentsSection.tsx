@@ -24,7 +24,7 @@ const items = [
     id: "a1",
     accent: "#aaed2e",
     tag: "Client Delivery",
-    title: "From Idea to Live Product — End to End",
+    title: "From Idea to Live Product - End to End",
     text: "Built and shipped production-ready platforms like Eden, a multi-modal generative AI platform for autonomous agents and image, video, and audio workflows, and Keepcoming, a multi-tenant loyalty platform with live Apple Wallet and Google Wallet integration, taking projects from architecture and development through deployment.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="w-6 h-6">

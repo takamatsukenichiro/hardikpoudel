@@ -5,7 +5,7 @@ import InquiryPopup from "@/components/ui/InquiryPopup";
 import { FadeInUp, StaggerContainer, StaggerItem } from "@/components/ui/MotionWrappers";
 
 export const metadata: Metadata = {
-  title: "Custom Business Web Applications — SaaS, Dashboards & APIs",
+  title: "Custom Business Web Applications - SaaS, Dashboards & APIs",
   description:
     "web application developer Hardik Poudel building powerful, scalable web apps with secure login, dashboards, real-time features, and payment integration. Built with React, Next.js, and Node.js. Hire me for your SaaS or business app.",
   alternates: {
@@ -42,14 +42,14 @@ export const metadata: Metadata = {
     description: "Web app developer building powerful, scalable web apps with secure auth, dashboards, and payment integration.",
     url: "https://hardikpoudel.com/services/web-apps",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "Custom Business Web Applications — Hardik Poudel",
+        alt: "Custom Business Web Applications - Hardik Poudel",
         type: "image/png",
       },
     ],
@@ -92,7 +92,7 @@ export default function WebAppsServicePage() {
   const process = [
     { step: "01", title: "Discovery & Requirements", desc: "Deep-dive into your business logic, user roles, data flows, integrations, and success metrics. Every feature is documented and prioritized." },
     { step: "02", title: "UI/UX Design & Figma Prototype", desc: "High-fidelity Figma mockups with interactive prototypes. You approve every screen, flow, and interaction before development begins." },
-    { step: "03", title: "Backend Development", desc: "API design, database schema, authentication, business logic, and third-party integrations — built with Node.js, Spring Boot, and PostgreSQL." },
+    { step: "03", title: "Backend Development", desc: "API design, database schema, authentication, business logic, and third-party integrations - built with Node.js, Spring Boot, and PostgreSQL." },
     { step: "04", title: "Frontend Development", desc: "Pixel-perfect React/Next.js frontend with real-time updates, responsive design, and smooth animations matching the approved Figma design." },
     { step: "05", title: "Testing, Deployment & Support", desc: "End-to-end testing, performance optimization, CI/CD pipeline setup, cloud deployment, and ongoing maintenance." },
   ];
@@ -128,7 +128,7 @@ export default function WebAppsServicePage() {
               </span>
             </h1>
             <p className="text-gray-400 text-sm sm:text-base leading-relaxed max-w-xl mb-8">
-              From SaaS platforms and dashboards to booking systems and marketplaces — I build powerful web apps with secure auth, real-time features, and payment integration.
+              From SaaS platforms and dashboards to booking systems and marketplaces - I build powerful web apps with secure auth, real-time features, and payment integration.
             </p>
             <InquiryPopup trigger={<button className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full font-bold text-[#0a0a0a] text-sm transition-all duration-200 hover:scale-105 active:scale-95" style={{ background: "#aaed2e" }}>Start Your Web App Project</button>} />
           </FadeInUp>
@@ -148,9 +148,9 @@ export default function WebAppsServicePage() {
             <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {[
                 { title: "Business Logic", desc: "What does your app do? Workflows, rules, calculations, and data transformations." },
-                { title: "User Roles", desc: "Admin, manager, viewer — who can do what? Role-based access is designed from day one." },
+                { title: "User Roles", desc: "Admin, manager, viewer - who can do what? Role-based access is designed from day one." },
                 { title: "Data & Database", desc: "What data do you store? Relationships, volumes, and retention requirements." },
-                { title: "Integrations", desc: "Payment gateways, email services, CRMs, ERPs — list every third-party connection." },
+                { title: "Integrations", desc: "Payment gateways, email services, CRMs, ERPs - list every third-party connection." },
                 { title: "Scale & Performance", desc: "Expected users, concurrent sessions, and response time requirements." },
                 { title: "Existing Systems", desc: "Legacy software, APIs, or databases that need to connect with the new app." },
               ].map((item, i) => (
@@ -208,7 +208,7 @@ export default function WebAppsServicePage() {
                 Step 3
               </span>
               <h2 className="font-black uppercase text-[#0a0a0a] text-3xl sm:text-4xl mb-4">DEVELOPMENT PROCESS</h2>
-              <p className="text-gray-500 text-sm leading-relaxed max-w-2xl">From confirmed design to deployed application — structured, transparent, and on schedule.</p>
+              <p className="text-gray-500 text-sm leading-relaxed max-w-2xl">From confirmed design to deployed application - structured, transparent, and on schedule.</p>
             </FadeInUp>
             <StaggerContainer className="space-y-6">
               {process.map((item, i) => (

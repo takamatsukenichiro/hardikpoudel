@@ -5,9 +5,9 @@ import InquiryForm from "@/components/ui/InquiryForm";
 import { FadeInUp } from "@/components/ui/MotionWrappers";
 
 export const metadata: Metadata = {
-  title: "Hire Hardik Poudel — Start Your Project & Contact",
+  title: "Hire Hardik Poudel - Start Your Project & Contact",
   description:
-    "Hire Hardik Poudel as your Full-Stack & AI Engineer. Free 30-minute consultation. Get a custom website, mobile app, SaaS platform, or business software built for your needs. Contact now — available worldwide from Texas, US.",
+    "Hire Hardik Poudel as your Full-Stack & AI Engineer. Free 30-minute consultation. Get a custom website, mobile app, SaaS platform, or business software built for your needs. Contact now - available worldwide from Texas, US.",
   keywords: [
     "hire freelance developer",
     "freelance developer contact",
@@ -36,26 +36,26 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Hire Hardik Poudel — Start Your Project & Contact",
+    title: "Hire Hardik Poudel - Start Your Project & Contact",
     description:
       "Hire Hardik Poudel as your Full-Stack & AI Engineer. Free 30-minute consultation. Custom websites, mobile apps, and business software.",
     url: "https://hardikpoudel.com/contact",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "Hire Hardik Poudel — Full-Stack & AI Engineer",
+        alt: "Hire Hardik Poudel - Full-Stack & AI Engineer",
         type: "image/png",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Hire Hardik Poudel — Start Your Project & Contact",
+    title: "Hire Hardik Poudel - Start Your Project & Contact",
     description:
       "Hire Hardik Poudel as your Full-Stack & AI Engineer. Free 30-minute consultation.",
     images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
@@ -68,7 +68,7 @@ export default function ContactPage() {
   const contactPageSchema = {
     "@context": "https://schema.org",
     "@type": "ContactPage",
-    "name": "Hire Hardik Poudel — Project Inquiry & Free Discovery Call",
+    "name": "Hire Hardik Poudel - Project Inquiry & Free Discovery Call",
     "description": "Schedule a free 30-minute discovery call and get a custom estimate for your web application, mobile app, SaaS platform, or business website within 24 hours.",
     "url": "https://hardikpoudel.com/contact",
     "mainEntity": {

@@ -470,7 +470,7 @@ export default function InquiryForm({ onSuccess }: InquiryFormProps) {
 
   return (
     <form onSubmit={handleSubmit} className="inquiry-form flex flex-col gap-2.5 sm:gap-3">
-      {/* Row 1 — Name, Email, Phone */}
+      {/* Row 1 - Name, Email, Phone */}
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2.5">
         <Field label="Your Name" required error={errors.name}>
           <input
@@ -532,7 +532,7 @@ export default function InquiryForm({ onSuccess }: InquiryFormProps) {
         </Field>
       </div>
 
-      {/* Row 2 — Company & Timeline */}
+      {/* Row 2 - Company & Timeline */}
       <div className="grid grid-cols-1 md:grid-cols-12 gap-2.5 sm:gap-3">
         <div className="md:col-span-4">
           <Field label="Company / Brand">
@@ -572,9 +572,9 @@ export default function InquiryForm({ onSuccess }: InquiryFormProps) {
         </div>
       </div>
 
-      {/* Row 3 — Services (Left) & Budget (Right with Live Currency Toggle) */}
+      {/* Row 3 - Services (Left) & Budget (Right with Live Currency Toggle) */}
       <div className="grid grid-cols-1 md:grid-cols-2 gap-2.5 sm:gap-3">
-        {/* Services Needed — Clean & Direct Multi-Select Chips */}
+        {/* Services Needed - Clean & Direct Multi-Select Chips */}
         <ServicesSelector
           selectedServices={formData.services}
           onToggle={toggleService}
@@ -632,7 +632,7 @@ export default function InquiryForm({ onSuccess }: InquiryFormProps) {
         </div>
       </div>
 
-      {/* Row 4 — Description */}
+      {/* Row 4 - Description */}
       <div>
         <label className="block text-[11px] sm:text-xs font-bold mb-1.5 tracking-wider uppercase" style={{ color: errors.description ? "#ff5555" : "#b4b4c2" }}>
           Project Details <span className="text-[#aaed2e]">*</span>

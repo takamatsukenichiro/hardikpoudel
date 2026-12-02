@@ -5,7 +5,7 @@ import InquiryPopup from "@/components/ui/InquiryPopup";
 import { FadeInUp, StaggerContainer, StaggerItem } from "@/components/ui/MotionWrappers";
 
 export const metadata: Metadata = {
-  title: "Domain & SSL Protection Services — Website Security & Monitoring",
+  title: "Domain & SSL Protection Services - Website Security & Monitoring",
   description:
     "Secure your online presence with domain setup, SSL certificates, DNS management, DDoS protection, and 24/7 security monitoring by Hardik Poudel. Hire a security-conscious developer.",
   alternates: {
@@ -40,14 +40,14 @@ export const metadata: Metadata = {
     description: "Secure your online presence with domain, SSL, and security monitoring.",
     url: "https://hardikpoudel.com/services/domain-ssl",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "Domain & SSL Protection — Hardik Poudel",
+        alt: "Domain & SSL Protection - Hardik Poudel",
         type: "image/png",
       },
     ],
@@ -98,8 +98,8 @@ export default function DomainSslServicePage() {
   const features = [
     { title: "Domain Registration", desc: "Register or transfer domains with optimal DNS configuration for speed and reliability." },
     { title: "SSL Certificates", desc: "Free Let's Encrypt or premium SSL certificates with automatic renewal." },
-    { title: "HTTPS Enforcement", desc: "Force HTTPS on all pages with proper 301 redirects — no mixed content warnings." },
-    { title: "Security Headers", desc: "CSP, HSTS, X-Frame-Options, and more — configured for maximum protection." },
+    { title: "HTTPS Enforcement", desc: "Force HTTPS on all pages with proper 301 redirects - no mixed content warnings." },
+    { title: "Security Headers", desc: "CSP, HSTS, X-Frame-Options, and more - configured for maximum protection." },
     { title: "DDoS Protection", desc: "Cloudflare-powered DDoS mitigation with rate limiting and bot detection." },
     { title: "Uptime Monitoring", desc: "24/7 monitoring with instant alerts via email, SMS, or Slack if your site goes down." },
   ];
@@ -126,7 +126,7 @@ export default function DomainSslServicePage() {
               </span>
             </h1>
             <p className="text-gray-400 text-sm sm:text-base leading-relaxed max-w-xl mb-8">
-              Secure your digital assets end-to-end — domain setup, SSL certificates, security headers, DDoS protection, and 24/7 monitoring. Your website and users stay protected.
+              Secure your digital assets end-to-end - domain setup, SSL certificates, security headers, DDoS protection, and 24/7 monitoring. Your website and users stay protected.
             </p>
             <InquiryPopup trigger={<button className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full font-bold text-[#0a0a0a] text-sm transition-all duration-200 hover:scale-105 active:scale-95" style={{ background: "#aaed2e" }}>Secure Your Website</button>} />
           </FadeInUp>
@@ -147,8 +147,8 @@ export default function DomainSslServicePage() {
               {[
                 { title: "Current Setup", desc: "Existing domain, hosting, DNS provider, and any current SSL certificates." },
                 { title: "Security Concerns", desc: "Known vulnerabilities, past incidents, or specific security requirements." },
-                { title: "Compliance Needs", desc: "GDPR, HIPAA, PCI-DSS — regulatory requirements that affect your security posture." },
-                { title: "Traffic & Scale", desc: "Expected traffic volume and growth plans — DDoS protection scales with you." },
+                { title: "Compliance Needs", desc: "GDPR, HIPAA, PCI-DSS - regulatory requirements that affect your security posture." },
+                { title: "Traffic & Scale", desc: "Expected traffic volume and growth plans - DDoS protection scales with you." },
                 { title: "Budget & Preferences", desc: "Free (Let's Encrypt) or premium SSL? Cloudflare or AWS? I match your needs." },
                 { title: "Monitoring Alerts", desc: "Who gets notified when something goes wrong? Email, SMS, Slack integration." },
               ].map((item, i) => (
@@ -177,7 +177,7 @@ export default function DomainSslServicePage() {
                 </span>
                 <h2 className="font-black uppercase text-[#0a0a0a] text-3xl sm:text-4xl mb-6">SECURITY SETUP & 24/7 MONITORING</h2>
                 <p className="text-gray-500 text-sm leading-relaxed mb-6">
-                  From SSL installation to DDoS protection — I set up a comprehensive security layer and monitor it around the clock so you never have to worry.
+                  From SSL installation to DDoS protection - I set up a comprehensive security layer and monitor it around the clock so you never have to worry.
                 </p>
                 <div className="space-y-4">
                   {["SSL certificate installation & auto-renewal", "HTTPS enforcement with zero mixed content", "Cloudflare CDN & DDoS protection setup", "Security headers (CSP, HSTS, X-Frame)", "24/7 uptime monitoring with instant alerts", "Monthly security reports and vulnerability scans"].map((item, i) => (
@@ -206,7 +206,7 @@ export default function DomainSslServicePage() {
                 Step 3
               </span>
               <h2 className="font-black uppercase text-[#0a0a0a] text-3xl sm:text-4xl mb-4">PROTECTION PROCESS</h2>
-              <p className="text-gray-500 text-sm leading-relaxed max-w-2xl">A systematic approach to lock down your infrastructure — from domain to deployment.</p>
+              <p className="text-gray-500 text-sm leading-relaxed max-w-2xl">A systematic approach to lock down your infrastructure - from domain to deployment.</p>
             </FadeInUp>
             <StaggerContainer className="space-y-6">
               {process.map((item, i) => (

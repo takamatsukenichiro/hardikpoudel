@@ -57,7 +57,7 @@ export default function BookCallButton() {
           aria-label="Book a free call"
           className="relative flex items-center flex-row-reverse p-2.5 sm:p-3 rounded-full bg-[#0d0d0f]/95 border border-[#aaed2e]/40 backdrop-blur-xl text-white shadow-[0_12px_36px_rgba(0,0,0,0.85),0_0_20px_rgba(170,237,46,0.2)] hover:border-[#aaed2e] hover:shadow-[0_16px_44px_rgba(170,237,46,0.4)] transition-all duration-300 transform group-hover:-translate-y-1 active:translate-y-0 cursor-pointer overflow-hidden"
         >
-          {/* Calendar/Call Icon Badge — Anchored on the Right */}
+          {/* Calendar/Call Icon Badge - Anchored on the Right */}
           <div className="relative flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#aaed2e] text-[#0a0a0a] font-bold shrink-0 shadow-[0_0_12px_rgba(170,237,46,0.6)]">
             {/* Pulsing online status dot */}
             <span className="absolute -top-0.5 -right-0.5 flex h-2.5 w-2.5">

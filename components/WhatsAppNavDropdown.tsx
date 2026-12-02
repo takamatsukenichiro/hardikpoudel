@@ -10,7 +10,7 @@ export default function WhatsAppNavDropdown() {
   const [qrLoaded, setQrLoaded] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
 
-  // Secure WhatsApp redirect URL — hides raw phone number from GitHub source code
+  // Secure WhatsApp redirect URL - hides raw phone number from GitHub source code
   const whatsappUrl = "/api/whatsapp";
   const absoluteRedirectUrl = "https://hardikpoudel.com/api/whatsapp";
   

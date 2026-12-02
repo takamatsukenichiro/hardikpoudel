@@ -208,7 +208,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: post.excerpt,
       type: "article",
       url,
-      siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+      siteName: "Hardik Poudel - Full-Stack & AI Engineer",
       publishedTime: post.date,
       authors: [post.author],
       locale: "en_IN",
@@ -217,7 +217,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
           url: postImage,
           width: 1200,
           height: 630,
-          alt: `${post.title} — Article by Hardik Poudel`,
+          alt: `${post.title} - Article by Hardik Poudel`,
           type: "image/jpeg",
         },
       ],
@@ -229,7 +229,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       images: [
         {
           url: postImage,
-          alt: `${post.title} — Article by Hardik Poudel`,
+          alt: `${post.title} - Article by Hardik Poudel`,
         },
       ],
       site: "@hardikpoudel",
@@ -281,7 +281,7 @@ export default async function BlogPostPage({ params }: Props) {
     },
     publisher: {
       "@type": "Organization",
-      name: "Hardik Poudel — Freelance Development Services",
+      name: "Hardik Poudel - Freelance Development Services",
       url: siteUrl,
       logo: {
         "@type": "ImageObject",
@@ -376,7 +376,7 @@ export default async function BlogPostPage({ params }: Props) {
             <div className="rounded-2xl sm:rounded-3xl overflow-hidden border border-[#e8eaed] shadow-[0_20px_60px_rgba(0,0,0,0.12)]">
               <Image
                 src={post.image}
-                alt={`${post.title} — ${post.category} article by Hardik Poudel`}
+                alt={`${post.title} - ${post.category} article by Hardik Poudel`}
                 width={1536}
                 height={1024}
                 priority
@@ -469,7 +469,7 @@ export default async function BlogPostPage({ params }: Props) {
                 </div>
                 <div>
                   <p className="font-black text-sm text-[#0a0a0a] mb-1">
-                    {post.author} <span className="font-medium text-gray-400">— Full-Stack & AI Engineer</span>
+                    {post.author} <span className="font-medium text-gray-400">- Full-Stack & AI Engineer</span>
                   </p>
                   <p className="text-xs text-gray-500 leading-relaxed mb-3">
                     Building enterprise-grade software since 2021. Specializes in Spring Boot microservices,

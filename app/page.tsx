@@ -60,7 +60,7 @@ export const metadata: Metadata = {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "Hardik Poudel — Full-Stack & AI Engineer",
+        alt: "Hardik Poudel - Full-Stack & AI Engineer",
       },
       {
         url: "https://hardikpoudel.com/sm-logo.svg",

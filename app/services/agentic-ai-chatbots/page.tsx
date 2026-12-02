@@ -5,7 +5,7 @@ import InquiryPopup from "@/components/ui/InquiryPopup";
 import { FadeInUp, StaggerContainer, StaggerItem } from "@/components/ui/MotionWrappers";
 
 export const metadata: Metadata = {
-  title: "Agentic AI Chatbots & Business Automation Services — Custom AI Agents",
+  title: "Agentic AI Chatbots & Business Automation Services - Custom AI Agents",
   description:
     "Custom Agentic AI Chatbots and Business Automation workflows built by Hardik Poudel. Autonomous AI agents powered by OpenAI, Claude, LangChain & Vector Databases for 24/7 lead capture, support, and task execution.",
   alternates: {
@@ -31,14 +31,14 @@ export const metadata: Metadata = {
     description: "Custom Agentic AI Chatbots & autonomous workflows to automate customer support, lead capture, and operations.",
     url: "https://hardikpoudel.com/services/agentic-ai-chatbots",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "Agentic AI Chatbots & Automation Services — Hardik Poudel",
+        alt: "Agentic AI Chatbots & Automation Services - Hardik Poudel",
         type: "image/png",
       },
     ],
@@ -87,7 +87,7 @@ export default function AgenticAiChatbotsServicePage() {
   ];
 
   const features = [
-    { title: "Autonomous Tool Execution", desc: "AI agents that perform actions — book meetings, search DBs, generate invoices, and send emails." },
+    { title: "Autonomous Tool Execution", desc: "AI agents that perform actions - book meetings, search DBs, generate invoices, and send emails." },
     { title: "Retrieval-Augmented Generation (RAG)", desc: "Train your AI bot on your exact business PDFs, help docs, and database records." },
     { title: "Multi-Channel Availability", desc: "Embed your bot on your website, WhatsApp, Telegram, Slack, or custom web portals." },
     { title: "Database & CRM Sync", desc: "Seamless bi-directional sync with HubSpot, Supabase, PostgreSQL, and REST APIs." },

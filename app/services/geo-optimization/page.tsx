@@ -5,7 +5,7 @@ import InquiryPopup from "@/components/ui/InquiryPopup";
 import { FadeInUp, StaggerContainer, StaggerItem } from "@/components/ui/MotionWrappers";
 
 export const metadata: Metadata = {
-  title: "GEO & AI Search Optimization Services — Rank in Google AI, ChatGPT & Perplexity",
+  title: "GEO & AI Search Optimization Services - Rank in Google AI, ChatGPT & Perplexity",
   description:
     "Generative Engine Optimization (GEO) by Hardik Poudel. Position your brand as an authoritative source cited directly in Google AI Overviews (SGE), ChatGPT Search, and Perplexity AI responses.",
   alternates: {
@@ -32,14 +32,14 @@ export const metadata: Metadata = {
     description: "Generative Engine Optimization (GEO) to get your business cited in Google AI Overviews, ChatGPT & Perplexity.",
     url: "https://hardikpoudel.com/services/geo-optimization",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "GEO & AI Search Optimization Services — Hardik Poudel",
+        alt: "GEO & AI Search Optimization Services - Hardik Poudel",
         type: "image/png",
       },
     ],

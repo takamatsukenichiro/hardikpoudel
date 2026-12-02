@@ -119,7 +119,7 @@ export async function POST(request: NextRequest) {
           },
         });
 
-        const fromAddress = `"Hardik Poudel — Portfolio" <${mailUser}>`;
+        const fromAddress = `"Hardik Poudel - Portfolio" <${mailUser}>`;
 
         const htmlContent = buildInquiryHtml(
           name,
@@ -169,7 +169,7 @@ export async function POST(request: NextRequest) {
         await transporter.sendMail({
           from: fromAddress,
           to: email,
-          subject: "Inquiry Received — Hardik Poudel",
+          subject: "Inquiry Received - Hardik Poudel",
           html: confirmationHtml,
         });
       } catch (mailErr) {

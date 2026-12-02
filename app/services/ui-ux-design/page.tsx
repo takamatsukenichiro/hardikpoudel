@@ -5,9 +5,9 @@ import InquiryPopup from "@/components/ui/InquiryPopup";
 import { FadeInUp, StaggerContainer, StaggerItem } from "@/components/ui/MotionWrappers";
 
 export const metadata: Metadata = {
-  title: "UI/UX Design Services — Figma Wireframes, Prototypes & Design Systems",
+  title: "UI/UX Design Services - Figma Wireframes, Prototypes & Design Systems",
   description:
-    "Professional UI/UX design services by Hardik Poudel — wireframes, prototypes, and design systems in Figma. Beautiful, user-centered interfaces that convert. Hire a UI/UX designer.",
+    "Professional UI/UX design services by Hardik Poudel - wireframes, prototypes, and design systems in Figma. Beautiful, user-centered interfaces that convert. Hire a UI/UX designer.",
   alternates: {
     canonical: "https://hardikpoudel.com/services/ui-ux-design",
     languages: {
@@ -37,17 +37,17 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "UI/UX Design Services | Hardik Poudel",
-    description: "Professional UI/UX design — wireframes, prototypes, and design systems in Figma.",
+    description: "Professional UI/UX design - wireframes, prototypes, and design systems in Figma.",
     url: "https://hardikpoudel.com/services/ui-ux-design",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "UI/UX Design Services — Hardik Poudel",
+        alt: "UI/UX Design Services - Hardik Poudel",
         type: "image/png",
       },
     ],
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     title: "UI/UX Design Services | Hardik Poudel",
-    description: "Professional UI/UX design — wireframes, prototypes, and design systems in Figma.",
+    description: "Professional UI/UX design - wireframes, prototypes, and design systems in Figma.",
     images: ["https://hardikpoudel.com/hardik/hardik_pf.jpg"],
     site: "@hardikpoudel",
     creator: "@hardikpoudel",
@@ -98,7 +98,7 @@ export default function UiUxDesignServicePage() {
   const deliverables = [
     { title: "User Personas", desc: "Data-driven profiles of your target users with goals, pain points, and behaviors." },
     { title: "User Flow Diagrams", desc: "Visual maps of every path a user can take through your product." },
-    { title: "Wireframes", desc: "Low-fi layouts for every screen — desktop and mobile." },
+    { title: "Wireframes", desc: "Low-fi layouts for every screen - desktop and mobile." },
     { title: "Hi-Fi Mockups", desc: "Pixel-perfect designs with real content, colors, and typography." },
     { title: "Interactive Prototype", desc: "Clickable Figma prototype with transitions and micro-interactions." },
     { title: "Design System", desc: "Component library with tokens, variants, and usage guidelines." },
@@ -126,7 +126,7 @@ export default function UiUxDesignServicePage() {
               </span>
             </h1>
             <p className="text-gray-400 text-sm sm:text-base leading-relaxed max-w-xl mb-8">
-              From wireframes to interactive Figma prototypes — I design intuitive, beautiful interfaces that make your product effortless to use and impossible to forget.
+              From wireframes to interactive Figma prototypes - I design intuitive, beautiful interfaces that make your product effortless to use and impossible to forget.
             </p>
             <InquiryPopup trigger={<button className="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-full font-bold text-[#0a0a0a] text-sm transition-all duration-200 hover:scale-105 active:scale-95" style={{ background: "#aaed2e" }}>Start Your Design Project</button>} />
           </FadeInUp>
@@ -146,8 +146,8 @@ export default function UiUxDesignServicePage() {
             <StaggerContainer className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
               {[
                 { title: "Product Vision", desc: "What problem does your product solve? Who is it for? What makes it different?" },
-                { title: "User Research", desc: "Existing user data, interviews, surveys, and analytics — I analyze it all." },
-                { title: "Brand Guidelines", desc: "Logo, colors, typography, and tone of voice — design stays consistent." },
+                { title: "User Research", desc: "Existing user data, interviews, surveys, and analytics - I analyze it all." },
+                { title: "Brand Guidelines", desc: "Logo, colors, typography, and tone of voice - design stays consistent." },
                 { title: "Competitor References", desc: "What do you like and dislike about competitors? I learn from the market." },
                 { title: "Platform & Devices", desc: "Web, mobile, tablet, or all? Screen sizes and platform-specific needs." },
                 { title: "Business Goals", desc: "Conversion targets, engagement metrics, and success criteria for the design." },
@@ -177,7 +177,7 @@ export default function UiUxDesignServicePage() {
                 </span>
                 <h2 className="font-black uppercase text-[#0a0a0a] text-3xl sm:text-4xl mb-6">FIGMA DESIGN & INTERACTIVE PROTOTYPE</h2>
                 <p className="text-gray-500 text-sm leading-relaxed mb-6">
-                  You get a complete Figma file with every screen, component, and interaction — plus a clickable prototype you can share with stakeholders and test with users.
+                  You get a complete Figma file with every screen, component, and interaction - plus a clickable prototype you can share with stakeholders and test with users.
                 </p>
                 <div className="space-y-4">
                   {["Complete Figma file with all screens and components", "Clickable prototype with realistic transitions", "Responsive variants for desktop, tablet, and mobile", "Annotated specs for developers", "User testing results and iteration history"].map((item, i) => (

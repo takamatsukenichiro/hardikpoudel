@@ -5,7 +5,7 @@ import InquiryPopup from "@/components/ui/InquiryPopup";
 import { FadeInUp, StaggerContainer, StaggerItem } from "@/components/ui/MotionWrappers";
 
 export const metadata: Metadata = {
-  title: "Digital Marketing & Growth Services — Paid Ads, CRO & Lead Generation",
+  title: "Digital Marketing & Growth Services - Paid Ads, CRO & Lead Generation",
   description:
     "Data-driven Digital Marketing, Google Ads (PPC), Meta Advertising, Conversion Rate Optimization (CRO), and Lead Funnels built by Hardik Poudel to scale business revenue.",
   alternates: {
@@ -31,14 +31,14 @@ export const metadata: Metadata = {
     description: "Data-driven Google Ads, Meta Paid Campaigns, CRO, and Lead Funnels engineered to scale business revenue.",
     url: "https://hardikpoudel.com/services/digital-marketing",
     type: "website",
-    siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+    siteName: "Hardik Poudel - Full-Stack & AI Engineer",
     locale: "en_IN",
     images: [
       {
         url: "https://hardikpoudel.com/hardik/hardik_pf.jpg",
         width: 1200,
         height: 630,
-        alt: "Digital Marketing & Growth Services — Hardik Poudel",
+        alt: "Digital Marketing & Growth Services - Hardik Poudel",
         type: "image/png",
       },
     ],

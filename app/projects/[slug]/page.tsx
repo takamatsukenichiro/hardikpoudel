@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!study) return {};
   const url = `${siteUrl}/projects/${study.slug}`;
   return {
-    title: `${study.title} — Case Study`,
+    title: `${study.title} - Case Study`,
     description: `${study.challenge} See how Hardik Poudel, a Full-Stack & AI Engineer, built this ${study.industry.toLowerCase()} project using ${study.techStack.slice(0, 3).join(", ")}.`,
     keywords: [
       study.title.toLowerCase(),
@@ -45,30 +45,30 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       },
     },
     openGraph: {
-      title: `${study.title} — Case Study | Hardik Poudel`,
+      title: `${study.title} - Case Study | Hardik Poudel`,
       description: `${study.challenge} Built with ${study.techStack.slice(0, 3).join(", ")} by full-stack developer Hardik Poudel.`,
       type: "article",
       url,
-      siteName: "Hardik Poudel — Full-Stack & AI Engineer",
+      siteName: "Hardik Poudel - Full-Stack & AI Engineer",
       locale: "en_IN",
       images: [
         {
           url: resolveImage(study.image),
           width: 1200,
           height: 630,
-          alt: `${study.title} — ${study.industry} Project by Hardik Poudel`,
+          alt: `${study.title} - ${study.industry} Project by Hardik Poudel`,
           type: "image/jpeg",
         },
       ],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${study.title} — Case Study`,
+      title: `${study.title} - Case Study`,
       description: `${study.challenge} Built with ${study.techStack.slice(0, 3).join(", ")} by Hardik Poudel.`,
       images: [
         {
           url: resolveImage(study.image),
-          alt: `${study.title} — ${study.industry} Project`,
+          alt: `${study.title} - ${study.industry} Project`,
         },
       ],
       site: "@hardikpoudel",
@@ -166,7 +166,7 @@ export default async function CaseStudyPage({ params }: Props) {
             <div className="rounded-2xl sm:rounded-3xl overflow-hidden border border-[#e8eaed] shadow-[0_20px_60px_rgba(0,0,0,0.12)]">
               <Image
                 src={study.image}
-                alt={`${study.title} — ${study.industry} project by Hardik Poudel`}
+                alt={`${study.title} - ${study.industry} project by Hardik Poudel`}
                 width={1536}
                 height={1024}
                 unoptimized
