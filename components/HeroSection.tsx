@@ -267,25 +267,6 @@ export default function HeroSection() {
       <section className="bg-white w-full py-4 sm:py-6 border-b border-gray-100/80">
         <div className="container-xl">
           <div className="flex flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4">
-            <div className="flex items-center gap-3 sm:gap-4 w-full sm:w-auto justify-center sm:justify-start">
-              <span className="text-xs sm:text-sm font-bold text-[#0a0a0a] whitespace-nowrap uppercase tracking-wider">
-                Follow Me:
-              </span>
-              <div className="flex items-center gap-2 sm:gap-3">
-                {socialLinks.map((s) => (
-                  <a
-                    key={s.id}
-                    href={s.href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-9 h-9 sm:w-11 sm:h-11 rounded-full border border-[#0a0a0a]/20 sm:border-2 sm:border-[#0a0a0a] flex items-center justify-center text-[#0a0a0a] bg-gray-50/50 sm:bg-transparent transition-all duration-200 hover:bg-[#0a0a0a] hover:text-white hover:scale-110 active:scale-95"
-                    aria-label={s.label || s.id}
-                  >
-                    {socialIcons[s.id]}
-                  </a>
-                ))}
-              </div>
-            </div>
             <div className="hidden lg:flex items-center gap-2 text-xs text-gray-400 font-medium">
               <span>Available for Freelance & Contract</span>
               <span className="w-1.5 h-1.5 rounded-full bg-[#aaed2e]" />
