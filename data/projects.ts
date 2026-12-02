@@ -44,10 +44,10 @@ export const projects: Project[] = [
 ];
 
 export const accomplishments: Accomplishment[] = [
-  { id: "projects", value: "80+", label: "Projects Completed" },
+  { id: "projects", value: "60+", label: "Projects Completed" },
   { id: "experience", value: "8+", label: "Years Experience" },
-  { id: "technologies", value: "40+", label: "Technologies Mastered" },
-  { id: "apis", value: "160+", label: "REST APIs Designed" },
+  { id: "technologies", value: "30+", label: "Technologies Mastered" },
+  { id: "apis", value: "120+", label: "REST APIs Designed" },
 ];
 
 export const socialLinks: SocialLink[] = [
