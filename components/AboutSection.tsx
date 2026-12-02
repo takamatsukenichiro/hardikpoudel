@@ -500,11 +500,11 @@ export default function AboutSection() {
               {[
                   "React",
                   "Next.js",
-                  "Svelte",
                   "TypeScript",
                   "Node.js",
                   "Python",
-                  "FastAPI",
+                  "C#",
+                  "Flask",
                   "Laravel",
                   "Java",
                   "Spring Boot",

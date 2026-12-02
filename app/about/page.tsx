@@ -88,57 +88,41 @@ const values = [
 
 const timeline = [
   {
-    year: "2013",
-    title: "Started the Journey",
-    text: "Began my software engineering career, building web applications and developing a strong foundation in frontend development, backend systems, and software engineering."
-  },
-  {
-    year: "2014",
-    title: "Frontend Engineering",
-    text: "Joined Zapproved and worked on production web applications using React, Node.js, Python, MongoDB, REST APIs, and modern frontend architecture."
-  },
-  {
-    year: "2017",
-    title: "Full-Stack Engineering",
-    text: "Expanded into full-stack engineering at the Seattle Mariners, building React and TypeScript applications, REST APIs, authentication systems, and real-time WebSocket features."
-  },
-  {
-    year: "2019",
-    title: "Performance & Scale",
-    text: "Joined ecoATM Gazelle and focused on high-performance web applications, frontend optimization, CMS architecture, A/B testing, and scalable development practices."
+    year: "2020",
+    title: "Engineering Foundations",
+    text: "Strengthened my software engineering foundations at Texas Tech University, helping students with programming, data structures, object-oriented programming, and assembly language."
   },
   {
     year: "2021",
-    title: "Enterprise Integrations",
-    text: "Expanded into enterprise integrations and automation, connecting business platforms through APIs, webhooks, middleware, authentication, and event-driven workflows."
+    title: "Professional Software Engineering",
+    text: "Worked as a Software Engineer at Triangle Works, developing web applications and custom APIs using React, TypeScript, Node.js, Python, and AWS. Later joined Digital Glyde as a Senior Software Developer."
   },
   {
     year: "2022",
-    title: "SaaS Automation",
-    text: "Worked across Salesforce, HubSpot, QuickBooks, Gmail, Mailgun, SaaSOptics, and other business systems to replace manual processes with secure API-driven automation."
+    title: "Advanced Full-Stack Development",
+    text: "Expanded my expertise in full-stack development using React, Next.js, TypeScript, Node.js, Python, and C#, focusing on maintainable code and scalable backend systems."
   },
   {
     year: "2023",
-    title: "Integration Architecture",
-    text: "Deepened expertise in enterprise system architecture, data synchronization, third-party APIs, authentication, and scalable integration platforms."
+    title: "Cross-Platform Development",
+    text: "Expanded into mobile application development using React Native and Flutter, building cross-platform applications connected to reliable backend services and REST APIs."
   },
   {
     year: "2024",
-    title: "Enterprise Systems",
-    text: "Joined RecordTrack to build and extend integrations across Zendesk, Salesforce Litify, and Filevine, developing middleware, automation workflows, APIs, and centralized management dashboards."
+    title: "Cloud & Application Architecture",
+    text: "Deepened my expertise in cloud infrastructure, database architecture, authentication, and deployment workflows using AWS, Azure, PostgreSQL, Supabase, and Firebase."
   },
   {
     year: "2025",
-    title: "AI & Modern Platforms",
-    text: "Expanded into AI-powered and multi-modal platforms, combining full-stack engineering, cloud infrastructure, APIs, automation, and intelligent system architecture."
+    title: "AI & Intelligent Applications",
+    text: "Expanded into AI-powered software development, integrating AI agents, chatbots, machine learning, and intelligent automation into modern web and mobile applications."
   },
   {
     year: "2026",
-    title: "Scaling Enterprise Systems",
-    text: "Continuing to build enterprise-grade AI, integration, and automation systems with a focus on scalable architectures, distributed platforms, and complex business workflows."
+    title: "Scalable & Intelligent Systems",
+    text: "Continuing to build reliable, scalable web, mobile, and AI-powered applications, combining full-stack engineering, cloud technologies, and intelligent automation to solve complex business challenges."
   },
 ];
-
 
 export default function AboutPage() {
   const personSchema = {
