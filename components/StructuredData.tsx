@@ -117,7 +117,7 @@ export default function StructuredData() {
             "name": "Doctor, Clinic & Healthcare Patient Portals",
             "serviceType": "Healthcare Software",
             "description": "Custom medical practice platforms with interactive BMI calculators, appointment booking engines, patient records, and automated two-way email/SMS notifications (as built for Dietomoumi.in).",
-            "url": `${websiteUrl}/portfolio/dietomoumi-dietation-doctor`,
+            "url": `${websiteUrl}/projects/dietomoumi-dietation-doctor`,
             "provider": { "@type": "Person", "name": "Hardik Poudel" }
           }
         },
@@ -128,7 +128,7 @@ export default function StructuredData() {
             "name": "Restaurant Online Ordering & Table Reservation Systems",
             "serviceType": "Hospitality Software",
             "description": "Full-stack restaurant platforms featuring real-time menu management, contactless table reservations, customer review workflows, and live kitchen order management dashboards (as built for Dugguz Delight).",
-            "url": `${websiteUrl}/portfolio/dugguz-delight-restaurant`,
+            "url": `${websiteUrl}/projects/dugguz-delight-restaurant`,
             "provider": { "@type": "Person", "name": "Hardik Poudel" }
           }
         },
@@ -139,7 +139,7 @@ export default function StructuredData() {
             "name": "E-Commerce & Online Retail Store Development",
             "serviceType": "E-Commerce Development",
             "description": "High-converting online shopping platforms with product catalogs, dynamic filtering, real-time inventory synchronization, and Razorpay/Stripe checkout (as built for Super Gearz sports retail).",
-            "url": `${websiteUrl}/portfolio/super-gearz-sports-ecommerce`,
+            "url": `${websiteUrl}/projects/super-gearz-sports-ecommerce`,
             "provider": { "@type": "Person", "name": "Hardik Poudel" }
           }
         },
@@ -194,7 +194,7 @@ export default function StructuredData() {
             "name": "FinTech High-Concurrency Microservices & Payment Gateways",
             "serviceType": "FinTech Architecture",
             "description": "Enterprise microservices built with Java 21, Spring Boot 3, Apache Kafka, and PostgreSQL handling 12,000+ concurrent transactions/second with 99.97% uptime (as built for PayBridge).",
-            "url": `${websiteUrl}/portfolio/fintech-payment-platform`,
+            "url": `${websiteUrl}/projects/fintech-payment-platform`,
             "provider": { "@type": "Person", "name": "Hardik Poudel" }
           }
         },
@@ -408,7 +408,7 @@ export default function StructuredData() {
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Home", "item": websiteUrl },
       { "@type": "ListItem", "position": 2, "name": "Services", "item": `${websiteUrl}/services` },
-      { "@type": "ListItem", "position": 3, "name": "Portfolio", "item": `${websiteUrl}/portfolio` },
+      { "@type": "ListItem", "position": 3, "name": "Portfolio", "item": `${websiteUrl}/projects` },
       { "@type": "ListItem", "position": 4, "name": "Process", "item": `${websiteUrl}/process` },
       { "@type": "ListItem", "position": 5, "name": "Blog", "item": `${websiteUrl}/blog` },
       { "@type": "ListItem", "position": 6, "name": "About", "item": `${websiteUrl}/about` },

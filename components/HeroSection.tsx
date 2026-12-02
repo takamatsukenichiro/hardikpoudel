@@ -128,7 +128,7 @@ export default function HeroSection() {
                 />
 
                 <Link
-                  href="/portfolio"
+                  href="/projects"
                   className="group inline-flex items-center justify-center gap-2 sm:gap-3 pl-1.5 pr-3.5 sm:pl-2 sm:pr-5 py-1.5 sm:py-2 rounded-full font-semibold text-white text-xs sm:text-sm border border-white/20 bg-white/5 backdrop-blur-sm transition-all duration-200 hover:bg-white/10 hover:border-white/40 hover:scale-105 active:scale-95 whitespace-nowrap flex-shrink-0"
                 >
                   <span className="flex items-center justify-center w-7 h-7 sm:w-9 sm:h-9 rounded-full border-2 border-white/30 bg-white/10 flex-shrink-0 transition-transform duration-300 group-hover:rotate-45">

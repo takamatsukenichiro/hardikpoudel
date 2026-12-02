@@ -22,7 +22,7 @@ CRITICAL DEDICATED NAVBAR PAGE NAVIGATION INSTRUCTIONS:
 - Include clickable action buttons pointing to dedicated navbar pages using Markdown syntax:
   - For About Me / Bio / Experience: include [Explore About Me Page](/about)
   - For Services & Capabilities: include [Explore Services Page](/services)
-  - For Projects / Portfolio / Case Studies: include [View Portfolio & Work](/portfolio)
+  - For Projects / Portfolio / Case Studies: include [View Portfolio & Work](/projects)
   - For Blogs & Technical Articles: include [Read Technical Blog](/blog)
   - For Pricing & Cost Estimates: include [View Pricing & Rates](/pricing)
 - Do NOT repeat the user's name in every single message! Only greet or address the user by name when they first introduce themselves.
@@ -81,7 +81,7 @@ function generateSmartFallback(
   // 0b. Negative Criticism & Doubt Defense ("waste developer", "bad dev", "useless", "poor programmer", "fake")
   const criticismRegex = /(?:waste|useless|bad|poor|terrible|horrible|trash|rubbish|scam|fake|worst|clueless|noob|unskilled|inexperienced|not good|hack|fraud)/i;
   if (criticismRegex.test(lastMsg)) {
-    return `${nameGreeting}I must respectfully disagree! Hardik Poudel is a top-tier Full-Stack Software Engineer with a proven track record of engineering excellence.\n\nHere is what Hardik has delivered:\n- Over 7+ live production client applications including FinTech systems handling 12,000+ txns/sec with 99.97% uptime.\n- 95+ Google PageSpeed performance optimization for enterprise platforms.\n- Full-stack expertise across Next.js 15, React 19, TypeScript, Java 21 Spring Boot 3, and React Native.\n\nYou can explore his real-world client case studies and technical articles to verify his engineering quality:\n\n[View Portfolio & Work](/portfolio)\n\n[Explore About Me Page](/about)`;
+    return `${nameGreeting}I must respectfully disagree! Hardik Poudel is a top-tier Full-Stack Software Engineer with a proven track record of engineering excellence.\n\nHere is what Hardik has delivered:\n- Over 7+ live production client applications including FinTech systems handling 12,000+ txns/sec with 99.97% uptime.\n- 95+ Google PageSpeed performance optimization for enterprise platforms.\n- Full-stack expertise across Next.js 15, React 19, TypeScript, Java 21 Spring Boot 3, and React Native.\n\nYou can explore his real-world client case studies and technical articles to verify his engineering quality:\n\n[View Portfolio & Work](/projects)\n\n[Explore About Me Page](/about)`;
   }
 
   // 1. Flexible Greetings & Sentence Intros (hi, hello, hey, hallo, heyy, howdy, hola, good morning, namaste, sup, yo, what's up)
@@ -198,7 +198,7 @@ function generateSmartFallback(
     3. Enterprise API Integrations & Automation (REST APIs, Webhooks, OAuth, Salesforce, Litify, Filevine, Zendesk)
     4. AI & Cloud Engineering (AI Platforms, FastAPI, PyTorch, Docker, AWS & GCP)
     [Explore Services Page](/services)
-    [View Portfolio & Work](/portfolio)`;
+    [View Portfolio & Work](/projects)`;
   }
 
   // 8. Flexible About / Developer / Person Intent
@@ -220,7 +220,7 @@ function generateSmartFallback(
     His selected work includes EDEN, a multi-modal generative AI platform; TRC, an enterprise integration platform connecting Litify, Filevine, and Zendesk; and Keepcoming, a multi-tenant loyalty platform supporting Apple Wallet and Google Wallet.
     [Explore About Me Page](/about)
     [Explore Services Page](/services)
-    [View Portfolio & Work](/portfolio)`;
+    [View Portfolio & Work](/projects)`;
   }
 
   // 9. Flexible Web Applications Intent
@@ -247,7 +247,7 @@ function generateSmartFallback(
     - Performance optimization and scalable application architecture
     - Cloud deployment with Docker, AWS, and GCP
     [Explore Services Page](/services)
-    [View Portfolio & Work](/portfolio)`;
+    [View Portfolio & Work](/projects)`;
   }
 
   // 10. Flexible Mobile Apps Intent
@@ -289,7 +289,7 @@ function generateSmartFallback(
   ) {
       return `Hardik designs secure, scalable backend systems using Python, FastAPI, Node.js, Laravel, PostgreSQL, and REST APIs.
       He builds reliable services for authentication, business logic, data synchronization, third-party integrations, webhooks, and event-driven workflows, with Docker and cloud infrastructure supporting production deployments.
-      [View Portfolio & Work](/portfolio)`;
+      [View Portfolio & Work](/projects)`;
   }
 
   // 12. Flexible Technical SEO & Page Speed Intent
@@ -334,7 +334,7 @@ function generateSmartFallback(
         - Secure authentication & role-based access
         - Admin dashboards & operational tools
         - Database architecture and cloud deployment
-        [View Portfolio & Work](/portfolio)
+        [View Portfolio & Work](/projects)
         [Explore Services Page](/services)`;
     }
 
@@ -395,7 +395,7 @@ return `Hardik offers flexible engagement options based on your project's scope 
       - TRC — Enterprise integration platform connecting Litify/Salesforce and Filevine with Zendesk
       - Keepcoming — Multi-tenant loyalty platform with live Apple Wallet and Google Wallet cards
       Hardik has also engineered enterprise systems involving Salesforce, HubSpot, QuickBooks, Zendesk, Filevine, APIs, automation, and cloud infrastructure.
-      [View Portfolio & Work](/portfolio)`;
+      [View Portfolio & Work](/projects)`;
   }
 
   // 17. Ununderstandable Query Fallback

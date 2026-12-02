@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const study = caseStudies.find((cs) => cs.slug === slug);
   if (!study) return {};
-  const url = `${siteUrl}/portfolio/${study.slug}`;
+  const url = `${siteUrl}/projects/${study.slug}`;
   return {
     title: `${study.title} — Case Study`,
     description: `${study.challenge} See how Hardik Poudel, a Full-Stack & AI Engineer, built this ${study.industry.toLowerCase()} project using ${study.techStack.slice(0, 3).join(", ")}.`,
@@ -99,7 +99,7 @@ export default async function CaseStudyPage({ params }: Props) {
     },
     datePublished: new Date().toISOString(),
     image: resolveImage(study.image),
-    url: `${siteUrl}/portfolio/${study.slug}`,
+    url: `${siteUrl}/projects/${study.slug}`,
     about: {
       "@type": "Organization",
       name: study.client,
@@ -123,7 +123,7 @@ export default async function CaseStudyPage({ params }: Props) {
           />
           <div className="container-xl relative z-10">
             <Link
-              href="/portfolio"
+              href="/projects"
               className="inline-flex items-center gap-2 text-xs sm:text-sm text-gray-400 hover:text-[#aaed2e] transition-colors mb-6"
             >
               <svg viewBox="0 0 14 14" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="w-3 h-3">
@@ -339,7 +339,7 @@ export default async function CaseStudyPage({ params }: Props) {
             <nav className="mt-14 grid grid-cols-1 sm:grid-cols-2 gap-4">
               {prevStudy ? (
                 <Link
-                  href={`/portfolio/${prevStudy.slug}`}
+                  href={`/projects/${prevStudy.slug}`}
                   className="group rounded-2xl border border-[#e8eaed] p-5 transition-all duration-300 hover:border-[#aaed2e] hover:shadow-md flex items-center gap-4"
                 >
                   <div className="hidden sm:block relative w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
@@ -362,7 +362,7 @@ export default async function CaseStudyPage({ params }: Props) {
               )}
               {nextStudy ? (
                 <Link
-                  href={`/portfolio/${nextStudy.slug}`}
+                  href={`/projects/${nextStudy.slug}`}
                   className="group rounded-2xl border border-[#e8eaed] p-5 transition-all duration-300 hover:border-[#aaed2e] hover:shadow-md flex items-center gap-4 sm:text-right"
                 >
                   <div className="min-w-0 flex-1">
@@ -395,7 +395,7 @@ export default async function CaseStudyPage({ params }: Props) {
                 More <span className="text-[#aaed2e]">Work</span>
               </h2>
               <Link
-                href="/portfolio"
+                href="/projects"
                 className="hidden sm:inline-flex items-center gap-2 text-xs font-extrabold text-[#0a0a0a] hover:text-[#aaed2e] transition-colors"
               >
                 View all projects
@@ -409,7 +409,7 @@ export default async function CaseStudyPage({ params }: Props) {
               {relatedStudies.map((related) => (
                 <FadeInUp key={related.id}>
                   <Link
-                    href={`/portfolio/${related.slug}`}
+                    href={`/projects/${related.slug}`}
                     className="group rounded-2xl border border-[#e8eaed] bg-white overflow-hidden flex flex-col transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_16px_40px_rgba(0,0,0,0.08)] hover:border-[#aaed2e] h-full"
                   >
                     <div className="relative w-full overflow-hidden" style={{ height: "clamp(150px, 16vw, 190px)" }}>

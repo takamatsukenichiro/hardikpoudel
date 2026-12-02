@@ -20,7 +20,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/services/digital-marketing`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.9 },
     { url: `${BASE_URL}/services/agentic-ai-chatbots`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.9 },
     { url: `${BASE_URL}/services/integration-automation`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.9 },
-    { url: `${BASE_URL}/portfolio`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.95 },
+    { url: `${BASE_URL}/projects`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.95 },
     { url: `${BASE_URL}/process`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.85 },
     { url: `${BASE_URL}/about`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.9 },
     { url: `${BASE_URL}/contact`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.95 },
@@ -35,7 +35,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const caseStudyPages = caseStudies.map((cs) => ({
-    url: `${BASE_URL}/portfolio/${cs.slug}`,
+    url: `${BASE_URL}/projects/${cs.slug}`,
     lastModified: new Date(),
     changeFrequency: "monthly" as const,
     priority: 0.85,

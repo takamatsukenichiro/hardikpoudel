@@ -44,7 +44,7 @@ export default function manifest(): MetadataRoute.Manifest {
         name: "View Live Case Studies",
         short_name: "Portfolio",
         description: "Explore production web & mobile application portfolio",
-        url: "/portfolio",
+        url: "/projects",
         icons: [{ src: "/hardik/hardik_pf.jpg", sizes: "192x192" }],
       },
       {

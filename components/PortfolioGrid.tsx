@@ -41,7 +41,7 @@ export default function PortfolioGrid({ studies }: { studies: CaseStudy[] }) {
           {filtered.map((study) => (
             <StaggerItem key={study.id}>
               <Link
-                href={`/portfolio/${study.slug}`}
+                href={`/projects/${study.slug}`}
                 className="project-card group rounded-2xl border-2 border-[#e8eaed] bg-white overflow-hidden flex flex-col h-full"
               >
                 <div className="relative overflow-hidden" style={{ height: "clamp(220px, 30vw, 300px)" }}>

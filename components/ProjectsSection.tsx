@@ -9,7 +9,7 @@ import { FadeInUp, StaggerContainer, StaggerItem } from "@/components/ui/MotionW
 function CaseStudyCard({ study, index }: { study: typeof caseStudies[0]; index: number }) {
   return (
     <Link
-      href={`/portfolio/${study.slug}`}
+      href={`/projects/${study.slug}`}
       className="project-card group rounded-2xl border-2 border-white/10 bg-white/5 overflow-hidden flex flex-col h-full hover:border-[#aaed2e]/50 hover:shadow-[0_8px_40px_-10px_rgba(170,237,46,0.1)] transition-all duration-500"
     >
       <div className="relative overflow-hidden" style={{ height: "clamp(210px, 28vw, 280px)" }}>
@@ -221,7 +221,7 @@ export default function ProjectsSection() {
               </button>
             </div>
             <Link
-              href="/portfolio"
+              href="/projects"
               className="hidden lg:inline-flex items-center gap-3 px-6 py-3.5 rounded-full font-bold text-sm border-2 border-white/15 text-white hover:border-[#aaed2e] hover:bg-[#aaed2e] hover:text-[#0a0a0a] transition-all duration-300"
             >
               View All Work
@@ -287,7 +287,7 @@ export default function ProjectsSection() {
             </button>
           </div>
           <Link
-            href="/portfolio"
+            href="/projects"
             className="group flex items-center gap-3 px-8 py-4 rounded-full font-bold text-sm border-2 border-white/15 text-white hover:border-[#aaed2e] hover:bg-[#aaed2e] hover:text-[#0a0a0a] transition-all duration-300"
           >
             View All Work
