@@ -217,7 +217,7 @@ function generateSmartFallback(
     lastMsg.includes("profile")
   ) {
     return `${nameGreeting}Hardik Poudel is a Senior Full-Stack Software Engineer and Enterprise Integration Engineer based in Texas, US. With 8+ years of experience, he builds scalable web applications, AI-powered platforms, enterprise integrations, APIs, and cloud-based systems.
-    His selected work includes EDEN, a multi-modal generative AI platform; TRC, an enterprise integration platform connecting Litify, Filevine, and Zendesk; and Keepcoming, a multi-tenant loyalty platform supporting Apple Wallet and Google Wallet.
+    His selected work includes EDEN, a multi-modal generative AI platform; Enterprise integration platforms connecting Litify, Filevine, and Zendesk; and Keepcoming, a multi-tenant loyalty platform supporting Apple Wallet and Google Wallet.
     [Explore About Me Page](/about)
     [Explore Services Page](/services)
     [View Portfolio & Work](/projects)`;
@@ -392,7 +392,7 @@ return `Hardik offers flexible engagement options based on your project's scope 
   ) {
       return `Here are some real-world platforms engineered by Hardik:
       - EDEN — Multi-modal generative AI platform for autonomous agents and image, video, and audio workflows
-      - TRC — Enterprise integration platform connecting Litify/Salesforce and Filevine with Zendesk
+      - Enterprise integration platform connecting Litify/Salesforce and Filevine with Zendesk
       - Keepcoming — Multi-tenant loyalty platform with live Apple Wallet and Google Wallet cards
       Hardik has also engineered enterprise systems involving Salesforce, HubSpot, QuickBooks, Zendesk, Filevine, APIs, automation, and cloud infrastructure.
       [View Portfolio & Work](/projects)`;

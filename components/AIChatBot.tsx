@@ -718,7 +718,6 @@ export default function AIChatBot() {
 
   const quickReplies = [
     { label: "Book a Free Call", text: "I want to book a free 30-minute discovery call with Hardik." },
-    { label: "Follow & Social Media", text: "What are Hardik's social media handles and follow links?" },
     { label: "About Hardik", text: "Who is Hardik Poudel? Tell me more about this developer." },
     { label: "Email & Contact", text: "What is Hardik's email ID and phone number?" },
     { label: "Web Application", text: "What services do you offer for Web Application development?" },
