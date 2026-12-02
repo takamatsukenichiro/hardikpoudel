@@ -1087,7 +1087,7 @@ export default function AIChatBot() {
                   </div>
                 </div>
 
-                <EmbeddedSocialLinksCard />
+                {/* <EmbeddedSocialLinksCard /> */}
               </div>
             )}
           </>
