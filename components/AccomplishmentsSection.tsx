@@ -36,7 +36,7 @@ const items = [
     id: "a2",
     accent: "#7b5adb",
     tag: "Full-Stack Range",
-    title: "40+ Technologies, One Trusted Developer",
+    title: "30+ Technologies, One Trusted Developer",
     text: "React, Next.js, Node.js, Python, C#, Flask, FastAPI, Laravel, Spring Boot, PostgreSQL, Docker, AWS, and GCP, I choose the right technologies for each project. From frontend experiences and backend APIs to authentication, integrations, cloud infrastructure, and deployment, I work across the full stack.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" className="w-6 h-6">
